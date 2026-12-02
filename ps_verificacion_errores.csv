@@ -500,6 +500,7 @@
 20239036202,2026-09-11 12:35:15,Buenos Aires Province,,Error El total distribuido debe ser igual a la base imponible,2
 20239036202,2026-10-13 11:29:20,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
 20239083979,2026-11-04 15:16:31,Buenos Aires,false,Error Debe ingresar 2 dígitos decimales después de la coma.,2
+20239083979,2026-12-01 11:25:48,Buenos Aires,false,Error Debe ingresar 2 dígitos decimales después de la coma.,2
 20240079241,2026-07-28 11:27:36,Santa Fe Province,,Error El total distribuido debe ser igual a la base imponible,2
 20240296382,2026-07-10 16:20:49,Rio Negro Province,,Error Problemas para obtener sus deducciones,2
 20240788439,2026-08-20 13:09:16,Buenos Aires Province,,Error Debe ingresar 2 dígitos decimales después de la coma.,2
@@ -760,6 +761,7 @@
 20315140863,2026-10-13 13:42:21,Rio Negro Province,false,Error El total distribuido debe ser igual a la base imponible,2
 20315285128,2026-07-17 10:45:28,Neuquen Province,"$0,00",Error Debes completar los datos del firmante para continuar.,2
 20315933340,2026-05-21 22:51:45,Cordoba Province,,Error Debe ingresar 2 dígitos decimales después de la coma.,2
+20318280232,2026-12-01 18:31:43,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,2
 20318782165,2026-10-16 16:52:32,Rio Negro Province,true,Error Debes completar los datos del firmante para continuar.,2
 20318897914,2026-07-17 16:11:28,Cordoba Province,,Error Debe ingresar 2 dígitos decimales después de la coma.,2
 20319256114,2026-11-13 18:01:03,Buenos Aires Province,false,Error Debe ingresar 2 dígitos decimales después de la coma.,2
@@ -1098,6 +1100,7 @@
 23162015524,2026-05-16 19:52:31,Cordoba Province,,Error Problemas para obtener sus deducciones,2
 23162015524,2026-05-16 20:08:13,Cordoba Province,,Error Problemas para obtener sus deducciones,2
 23172057144,2026-08-01 15:28:18,Neuquen Province,,Error Debe seleccionar un medio de pago,2
+23172057144,2026-12-01 00:35:08,Neuquen Province,false,Error Debe seleccionar un medio de pago,2
 23173098944,2026-11-18 11:43:00,San Luis Province,false,Error Debe ingresar 2 dígitos decimales después de la coma.,2
 23173098944,2026-11-18 11:43:06,San Luis Province,false,Error Debe ingresar 2 dígitos decimales después de la coma.,2
 23173266669,2026-05-14 12:57:12,Neuquen Province,,Error El total distribuido debe ser igual a la base imponible,2
@@ -1331,6 +1334,7 @@
 27119497812,2026-07-10 11:38:34,West Java,,Error Problemas para obtener sus deducciones,2
 27119497812,2026-08-10 18:53:18,West Java,,Error No puede continuar. Su Artículo debe ser 2,2
 27121856498,2026-11-02 09:36:32,Cordoba Province,false,Error Debe ingresar 2 dígitos decimales después de la coma.,2
+27121856498,2026-12-01 10:44:25,Cordoba Province,false,Error Debe ingresar 2 dígitos decimales después de la coma.,2
 27122090561,2026-07-10 16:12:01,Chubut Province,,Error Problemas para obtener sus deducciones,2
 27122397314,2026-11-10 09:55:20,Cordoba Province,false,Error El total distribuido debe ser igual a la base imponible,2
 27123888923,2026-06-17 15:02:30,Cordoba Province,,Error Debe seleccionar un medio de pago,2
@@ -2063,6 +2067,7 @@
 30716287544,2026-08-11 12:11:52,Cordoba Province,,Error Debe seleccionar un medio de pago,2
 30716296934,2026-09-16 23:34:16,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
 30716300907,2026-11-14 19:18:03,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
+30716304457,2026-12-01 14:04:13,Buenos Aires Province,true,"Error Falla al intentar cerrar DDJJ. No coincide el total de Ingresos Gravados: $ 0,00 con el total ",2
 30716316897,2026-11-18 11:23:04,Buenos Aires,false,Error Todas las Jurisdicciones deben tener Base Imponible mayor o igual a cero.,2
 30716326906,2026-05-21 15:16:30,Neuquen Province,,Error El total distribuido debe ser igual a la base imponible,2
 30716397765,2026-05-13 14:53:17,Provence-Alpes-Cote d'Azur,,Error El total distribuido debe ser igual a la base imponible,2
