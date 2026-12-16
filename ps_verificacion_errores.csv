@@ -11,11 +11,13 @@
 33717173479,2026-05-20 11:09:49,Salta Province,,Error El total distribuido debe ser igual a la base imponible,6
 20085674707,2026-04-17 15:51:52,Cordoba Province,,Error El total distribuido debe ser igual a la base imponible,5
 20241786553,2026-12-14 20:54:19,Buenos Aires Province,false,Error No se pudo conectar con el servidor,5
+20451694716,2026-12-16 11:45:38,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,5
 20135213099,2026-05-08 09:58:53,Cordoba Province,,Error Problemas para obtener sus deducciones,4
 20135213099,2026-05-08 10:34:13,Cordoba Province,,Error Problemas para obtener sus deducciones,4
 20135213099,2026-05-08 10:35:35,Cordoba Province,,Error Problemas para obtener sus deducciones,4
 20263969090,2026-04-14 19:59:36,Santa Cruz Province,,Error El total distribuido debe ser igual a la base imponible,4
 20201123055,2026-12-15 18:07:34,Mendoza Province,false,Error No se pudo conectar con el servidor,4
+20222125244,2026-12-16 11:51:45,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,4
 20282089697,2026-05-27 09:29:33,Cordoba Province,,Error Debe completar los campos,4
 20326582507,2026-09-15 08:44:02,Buenos Aires Province,,Error El total distribuido debe ser igual a la base imponible,4
 20940659036,2026-09-17 11:53:41,Buenos Aires,true,Error No se pudo conectar con el servidor,4
@@ -254,6 +256,7 @@
 20122219888,2026-08-05 08:31:02,Buenos Aires,"$0,00",Error Debes completar los datos del firmante para continuar.,2
 20122497152,2026-08-12 11:52:34,Santa Fe Province,,Error El total distribuido debe ser igual a la base imponible,2
 20122497152,2026-09-15 08:57:01,Santa Fe Province,,Error El total distribuido debe ser igual a la base imponible,2
+20122575404,2026-12-16 09:07:42,Buenos Aires,false,Error Debe ingresar 2 dígitos decimales después de la coma.,2
 20122793185,2026-11-05 01:25:29,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
 20123302398,2026-09-14 14:52:41,Cordoba Province,,Error Debe seleccionar un medio de pago,2
 20123459548,2026-09-07 18:12:46,Buenos Aires Province,"$16.600,00","Error Falla al intentar cerrar DDJJ. No coincide el total de Ingresos Gravados: $ 0,00 con el total ",2
@@ -381,6 +384,7 @@
 20164267181,2026-07-12 17:14:15,Rio Negro Province,,Error Problemas para obtener sus deducciones,2
 20165158343,2026-11-28 10:20:47,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
 20165626967,2026-11-24 09:40:38,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
+20165626967,2026-12-16 10:28:32,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
 20166413304,2026-08-13 17:41:59,Santa Fe Province,,Error El total distribuido debe ser igual a la base imponible,2
 20167249303,2026-12-15 16:26:29,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
 20167522433,2026-07-02 11:09:01,Cordoba Province,,Error Problemas para obtener sus deducciones,2
@@ -499,6 +503,8 @@
 20220137946,2026-07-17 13:13:26,Cordoba Province,,Error Todas las Jurisdicciones deben tener Base Imponible mayor o igual a cero.,2
 20221108753,2026-06-12 17:47:09,Mendoza Province,"$0,00",Error Debes completar los datos del firmante para continuar.,2
 20221998929,2026-08-17 14:30:05,Cordoba Province,"$63.324,26",Error No se pudo conectar con el servidor,2
+20222125244,2026-12-16 11:52:06,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
+20222125244,2026-12-16 11:52:24,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
 20222674205,2026-07-13 07:48:36,Entre Rios Province,,Error Problemas para obtener sus deducciones,2
 20222674205,2026-07-13 07:49:24,Entre Rios Province,,Error Debe seleccionar un medio de pago,2
 20222674205,2026-09-14 08:31:57,Entre Rios Province,,Error El total distribuido debe ser igual a la base imponible,2
@@ -548,6 +554,7 @@
 20241962718,2026-09-10 11:38:47,Rio Negro Province,,Error Debe seleccionar un medio de pago,2
 20242391323,2026-08-14 15:54:02,Santa Fe Province,,Error El total distribuido debe ser igual a la base imponible,2
 20242491603,2026-08-14 11:14:06,Buenos Aires Province,,Error El total distribuido debe ser igual a la base imponible,2
+20242643543,2026-12-16 11:00:09,Entre Rios Province,false,Error Debes completar los datos del firmante para continuar.,2
 20242764146,2026-10-28 11:40:08,La Pampa Province,true,Error Debes completar los datos del firmante para continuar.,2
 20242918534,2026-07-16 11:15:37,Rio Negro Province,,Error Problemas para obtener sus deducciones,2
 20245595906,2026-07-10 16:26:27,Misiones Province,,Error Problemas para obtener sus deducciones,2
@@ -636,6 +643,8 @@
 20261009774,2026-07-08 11:42:40,Buenos Aires,,Error Problemas para obtener sus deducciones,2
 20261937108,2026-06-23 12:48:25,Jujuy Province,,Error El total distribuido debe ser igual a la base imponible,2
 20262312144,2026-08-18 12:49:15,Cordoba Province,,Error El total distribuido debe ser igual a la base imponible,2
+20262440908,2026-12-16 09:24:15,Chaco Province,false,Error Todas las Jurisdicciones deben tener Base Imponible mayor o igual a cero.,2
+20265256156,2026-12-16 09:15:04,Rio Negro Province,false,Error El total distribuido debe ser igual a la base imponible,2
 20265493875,2026-08-19 22:42:00,Cordoba Province,,Error Debe seleccionar un medio de pago,2
 20265493875,2026-09-18 13:14:03,Cordoba Province,false,Error Debe seleccionar un medio de pago,2
 20265995242,2026-12-15 15:33:06,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
@@ -738,6 +747,7 @@
 20289080938,2026-11-03 09:10:34,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,2
 20289841114,2026-11-12 10:58:28,Buenos Aires Province,false,Error Debe ingresar 2 dígitos decimales después de la coma.,2
 20290477736,2026-11-12 19:58:43,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
+20290477736,2026-12-16 11:52:21,Buenos Aires Province,false,Error Debe seleccionar un medio de pago,2
 20291544577,2026-05-18 15:05:51,Neuquen Province,,Error El total distribuido debe ser igual a la base imponible,2
 20291544577,2026-06-03 12:20:18,Neuquen Province,,Error El total distribuido debe ser igual a la base imponible,2
 20291924396,2026-12-09 12:11:28,Buenos Aires,false,Error Debe ingresar 2 dígitos decimales después de la coma.,2
@@ -840,6 +850,7 @@
 20322442727,2026-06-17 13:02:55,Rio Negro Province,"$0,00",Error Error al validar DJ. Falla al validar datos de firmantes. El dato de nombre de firmante posee ,2
 20322564296,2026-05-21 08:22:52,Cordoba Province,,Error Problemas para obtener sus deducciones,2
 20322564296,2026-05-21 08:23:19,Cordoba Province,,Error Problemas para obtener sus deducciones,2
+20322564296,2026-12-16 09:48:24,Cordoba Province,false,Error El total distribuido debe ser igual a la base imponible,2
 20323832510,2026-08-14 15:56:01,Rio Negro Province,,Error El total distribuido debe ser igual a la base imponible,2
 20324331345,2026-07-12 12:07:23,Buenos Aires,,Error Problemas para obtener sus deducciones,2
 20325446448,2026-10-20 16:00:03,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
@@ -871,6 +882,7 @@
 20340053436,2026-10-09 10:39:38,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,2
 20340053436,2026-12-09 11:03:48,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,2
 20341087245,2026-11-04 10:03:51,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
+20342140778,2026-12-16 08:17:18,Buenos Aires Province,false,Error Debes completar los datos del firmante para continuar.,2
 20343438800,2026-11-14 16:57:40,Buenos Aires,true,Error Error al validar DJ. Falla al validar datos de firmantes. El dato de nombre de firmante posee ,2
 20343438800,2026-11-14 16:58:45,Buenos Aires,true,Error Error al validar DJ. Falla al validar datos de firmantes. El dato de nombre de firmante posee ,2
 20343438800,2026-11-14 16:59:14,Buenos Aires,true,Error Error al validar DJ. Falla al validar datos de firmantes. El dato de nombre de firmante posee ,2
@@ -1068,6 +1080,15 @@
 20450904377,2026-08-02 21:05:39,Cordoba Province,"$0,00",Error Debes completar los datos del firmante para continuar.,2
 20450904377,2026-08-02 21:05:41,Cordoba Province,"$0,00",Error Debes completar los datos del firmante para continuar.,2
 20451694716,2026-10-12 19:04:48,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,2
+20451694716,2026-12-16 11:43:20,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,2
+20451694716,2026-12-16 11:43:38,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,2
+20451694716,2026-12-16 11:43:46,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,2
+20451694716,2026-12-16 11:44:06,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,2
+20451694716,2026-12-16 11:44:09,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,2
+20451694716,2026-12-16 11:44:21,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,2
+20451694716,2026-12-16 11:44:22,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,2
+20451694716,2026-12-16 11:45:20,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,2
+20451694716,2026-12-16 11:45:36,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,2
 20452468582,2026-06-25 08:54:50,Cordoba Province,,Error Problemas para obtener sus deducciones,2
 20452468582,2026-07-13 09:22:24,Cordoba Province,,Error Problemas para obtener sus deducciones,2
 20452468582,2026-07-13 10:12:36,Cordoba Province,,Error Problemas para obtener sus deducciones,2
@@ -1079,6 +1100,7 @@
 20468397707,2026-09-16 09:31:48,Santa Fe Province,false,Error Debes completar los datos del firmante para continuar.,2
 20468810205,2026-07-10 12:14:01,Santa Fe Province,,Error Problemas para obtener sus deducciones,2
 20468810205,2026-07-10 12:18:02,Santa Fe Province,,Error Problemas para obtener sus deducciones,2
+20470941694,2026-12-16 10:30:06,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
 20471897745,2026-11-17 11:31:33,Hauts-de-France,false,Error El total distribuido debe ser igual a la base imponible,2
 20471897745,2026-11-17 11:35:28,Hauts-de-France,false,Error El total distribuido debe ser igual a la base imponible,2
 20473449588,2026-11-13 17:34:00,La Pampa Province,true,Error Debes completar los datos del firmante para continuar.,2
@@ -1109,6 +1131,7 @@
 20941079149,2026-07-16 12:50:30,Neuquen Province,,Error El total distribuido debe ser igual a la base imponible,2
 20941612904,2026-06-16 10:29:51,Chaco Province,,Error Problemas para obtener sus deducciones,2
 20941612904,2026-11-14 10:21:07,Chaco Province,false,Error Debes completar los datos del firmante para continuar.,2
+20941930469,2026-12-16 11:19:21,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,2
 20941982469,2026-07-10 11:39:37,Rio Negro Province,,Error Problemas para obtener sus deducciones,2
 20942031573,2026-06-17 19:04:21,Cordoba Province,"$0,00",Error Debes completar los datos del firmante para continuar.,2
 20946283666,2026-12-13 22:42:12,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
@@ -1281,6 +1304,7 @@
 23413366224,2026-07-29 18:41:04,Buenos Aires,,Error El total distribuido debe ser igual a la base imponible,2
 23414996094,2026-07-20 09:31:11,Chaco Province,"$0,00",Error Debes completar los datos del firmante para continuar.,2
 23430618539,2026-11-17 10:55:15,Cordoba Province,true,Error Debes completar los datos del firmante para continuar.,2
+23447533839,2026-12-16 08:44:16,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
 23456890059,2026-12-06 20:54:13,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
 23464091599,2026-09-18 12:17:48,Cordoba Province,false,Error Debes completar los datos del firmante para continuar.,2
 23496218914,2026-05-18 23:40:02,Cordoba Province,,Error El total distribuido debe ser igual a la base imponible,2
@@ -1549,6 +1573,9 @@
 27182796617,2026-09-15 17:19:25,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
 27183473315,2026-12-08 14:10:01,Buenos Aires Province,false,Error Debe ingresar 2 dígitos decimales después de la coma.,2
 27183473315,2026-12-08 14:10:09,Buenos Aires Province,false,Error Debe ingresar 2 dígitos decimales después de la coma.,2
+27183723915,2026-12-16 09:49:07,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
+27183723915,2026-12-16 09:49:52,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
+27183723915,2026-12-16 09:50:23,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
 27184510702,2026-10-03 19:09:05,Rio Negro Province,false,Error El total distribuido debe ser igual a la base imponible,2
 27187692100,2026-09-04 18:25:47,Mendoza Province,,Error El total distribuido debe ser igual a la base imponible,2
 27187797913,2026-11-10 09:06:48,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,2
@@ -1711,6 +1738,7 @@
 27284754374,2026-10-14 12:17:28,San Juan Province,false,Error Debe seleccionar un medio de pago,2
 27286174464,2026-11-18 19:37:46,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,2
 27286174464,2026-11-18 19:37:50,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,2
+27286174464,2026-12-16 12:38:30,Buenos Aires,false,Error Todas las Jurisdicciones deben tener Base Imponible mayor o igual a cero.,2
 27286241803,2026-05-18 09:06:47,Neuquen Province,,Error Problemas para obtener sus deducciones,2
 27289477018,2026-10-13 09:17:25,Neuquen Province,false,Error Debes completar los datos del firmante para continuar.,2
 27291744813,2026-08-14 16:36:29,Santa Cruz Province,,Error No se pudo conectar con el servidor,2
@@ -1738,6 +1766,8 @@
 27297361355,2026-07-11 08:32:28,Buenos Aires Province,,Error Problemas para obtener sus deducciones,2
 27298121994,2026-12-14 15:03:36,Buenos Aires Province,false,Error Todas las Jurisdicciones deben tener Base Imponible mayor o igual a cero.,2
 27298267883,2026-08-15 11:30:22,La Pampa Province,"$0,00",Error Debes completar los datos del firmante para continuar.,2
+27302657748,2026-12-16 09:03:37,Cordoba Province,false,Error El total distribuido debe ser igual a la base imponible,2
+27302657748,2026-12-16 09:03:51,Cordoba Province,false,Error Debe completar los campos,2
 27302772911,2026-11-17 08:31:29,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
 27303695449,2026-10-13 17:46:21,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
 27303695449,2026-10-13 17:46:34,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
@@ -1815,6 +1845,7 @@
 27326689888,2026-08-11 16:03:42,La Pampa Province,,Error El total distribuido debe ser igual a la base imponible,2
 27327568421,2026-11-17 18:33:03,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,2
 27328026339,2026-07-12 10:30:45,Cordoba Province,,Error Debe ingresar 2 dígitos decimales después de la coma.,2
+27328117059,2026-12-16 10:57:55,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
 27328294384,2026-12-14 11:22:33,Neuquen Province,false,Error Debe seleccionar un medio de pago,2
 27329026715,2026-06-16 09:27:38,Santa Fe Province,"$0,00",Error Debes completar los datos del firmante para continuar.,2
 27329243090,2026-09-14 11:30:50,Buenos Aires Province,"$0,00",Error No se pudo conectar con el servidor,2
@@ -1882,6 +1913,8 @@
 27365249232,2026-12-15 20:38:17,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
 27365787722,2026-08-13 09:17:51,Santa Fe Province,,Error Debe seleccionar un medio de pago,2
 27366307996,2026-11-03 22:29:24,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,2
+27368167318,2026-12-16 12:06:50,Rio Negro Province,false,Error Debe ingresar 2 dígitos decimales después de la coma.,2
+27368167318,2026-12-16 12:07:20,Rio Negro Province,false,Error Debe ingresar 2 dígitos decimales después de la coma.,2
 27368540582,2026-06-30 12:28:23,Buenos Aires,,Error Problemas para obtener sus deducciones,2
 27371200563,2026-07-15 12:39:48,Neuquen Province,,Error Problemas para obtener sus deducciones,2
 27371330998,2026-11-25 10:36:53,Buenos Aires Province,false,Error Debes completar los datos del firmante para continuar.,2
@@ -2550,6 +2583,8 @@
 30719088437,2026-11-13 15:07:00,Buenos Aires,false,"Error Falla al intentar cerrar DDJJ. No coincide el total de Ingresos no Gravados: $ 0,00 con el tot",2
 30719093686,2026-11-19 23:04:08,Rio Negro Province,false,Error Debes completar los datos del firmante para continuar.,2
 30719112737,2026-07-16 17:21:37,Buenos Aires,,Error Problemas para obtener sus deducciones,2
+30719112737,2026-12-16 11:41:51,Mendoza Province,false,Error El total distribuido debe ser igual a la base imponible,2
+30719112737,2026-12-16 11:42:05,Mendoza Province,false,Error El total distribuido debe ser igual a la base imponible,2
 30719118581,2026-07-15 19:06:04,Chubut Province,,Error Problemas para obtener sus deducciones,2
 30719121752,2026-06-18 09:48:25,Cordoba Province,,Error Problemas para obtener sus deducciones,2
 30719128927,2026-07-16 11:30:58,Neuquen Province,,Error El total distribuido debe ser igual a la base imponible,2
@@ -2837,6 +2872,7 @@
 20413568561,2026-07-13 11:45:42,Rio Negro Province,,Error Problemas para obtener sus deducciones,1
 20419756602,2026-07-08 11:16:42,Santa Fe Province,,Error Problemas para obtener sus deducciones,1
 20419756602,2026-07-08 11:16:43,Santa Fe Province,,Error Problemas para obtener sus deducciones,1
+20451694716,2026-12-16 11:45:37,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,1
 20939603175,2026-10-08 13:54:54,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,1
 20939603175,2026-10-08 13:54:55,Buenos Aires Province,false,Error El total distribuido debe ser igual a la base imponible,1
 20940403929,2026-11-22 15:22:37,Buenos Aires Province,false,Error Todas las Jurisdicciones deben tener Base Imponible mayor o igual a cero.,1
