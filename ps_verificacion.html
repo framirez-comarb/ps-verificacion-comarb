@@ -301,13 +301,13 @@
         <div>
             <h1>📋 Presentación Simplificada</h1>
             <div class="meta">
-                Propiedad: 485388348 · Generado: 17/12/2026 19:36 (ART)
+                Propiedad: 485388348 · Generado: 18/12/2026 13:32 (ART)
             </div>
             <div class="period-filter">
                 <label>Período:</label>
-                <input type="date" id="fecha-desde" value="2026-01-01" min="2026-01-01" max="2026-12-17">
+                <input type="date" id="fecha-desde" value="2026-01-01" min="2026-01-01" max="2026-12-18">
                 <span>a</span>
-                <input type="date" id="fecha-hasta" value="2026-12-17" min="2026-01-01" max="2026-12-17">
+                <input type="date" id="fecha-hasta" value="2026-12-18" min="2026-01-01" max="2026-12-18">
                 <button type="button" id="period-reset" title="Restablecer período completo">↺</button>
             </div>
         </div>
@@ -322,18 +322,18 @@
 
 <div class="main-tabs">
     <div class="main-tab active" onclick="switchMainTab('presentaciones')">Presentaciones (<span id="main-tab-count-presentaciones">10000</span>)</div>
-    <div class="main-tab" onclick="switchMainTab('errores')">Errores de validación (<span id="main-tab-count-errores">3017</span>)</div>
+    <div class="main-tab" onclick="switchMainTab('errores')">Errores de validación (<span id="main-tab-count-errores">3027</span>)</div>
 </div>
 
 <div id="main-tab-errores" class="main-tab-content">
     <div class="kpis">
         <div class="kpi">
             <div class="label">Errores totales</div>
-            <div class="value v6" id="kpi-err-total">3017</div>
+            <div class="value v6" id="kpi-err-total">3027</div>
         </div>
         <div class="kpi">
             <div class="label">CUITs con errores</div>
-            <div class="value v2" id="kpi-err-cuits">1421</div>
+            <div class="value v2" id="kpi-err-cuits">1427</div>
         </div>
     </div>
 
@@ -380,6 +380,66 @@
                 </tr>
             </thead>
             <tbody><tr>
+                <td class="mono">27135685068</td>
+                <td>2026-12-18 10:09:34</td>
+                <td>Santa Fe Province</td>
+                <td>false</td>
+                <td>Error El total distribuido debe ser igual a la base imponible</td>
+            </tr><tr>
+                <td class="mono">30718111613</td>
+                <td>2026-12-18 10:00:27</td>
+                <td>Salta Province</td>
+                <td>false</td>
+                <td>Error El total distribuido debe ser igual a la base imponible</td>
+            </tr><tr>
+                <td class="mono">30718490339</td>
+                <td>2026-12-18 09:54:00</td>
+                <td>Buenos Aires Province</td>
+                <td>false</td>
+                <td>Error El total distribuido debe ser igual a la base imponible</td>
+            </tr><tr>
+                <td class="mono">30710985231</td>
+                <td>2026-12-18 08:49:13</td>
+                <td>Buenos Aires</td>
+                <td>false</td>
+                <td>Error El total distribuido debe ser igual a la base imponible</td>
+            </tr><tr>
+                <td class="mono">20201998698</td>
+                <td>2026-12-18 00:32:40</td>
+                <td>Buenos Aires Province</td>
+                <td>false</td>
+                <td>Error Debe ingresar 2 dígitos decimales después de la coma.</td>
+            </tr><tr>
+                <td class="mono">27253556434</td>
+                <td>2026-12-17 23:02:04</td>
+                <td>Buenos Aires Province</td>
+                <td>false</td>
+                <td>Error Debe seleccionar un medio de pago</td>
+            </tr><tr>
+                <td class="mono">30719681049</td>
+                <td>2026-12-17 20:21:18</td>
+                <td>Rio Negro Province</td>
+                <td>false</td>
+                <td>Error Debes completar los datos del firmante para continuar.</td>
+            </tr><tr>
+                <td class="mono">27214512055</td>
+                <td>2026-12-17 20:13:29</td>
+                <td>Buenos Aires Province</td>
+                <td>false</td>
+                <td>Error El total distribuido debe ser igual a la base imponible</td>
+            </tr><tr>
+                <td class="mono">23393406844</td>
+                <td>2026-12-17 18:43:55</td>
+                <td>Buenos Aires Province</td>
+                <td>false</td>
+                <td>Error Todas las Jurisdicciones deben tener Base Imponible mayor o igual a cero.</td>
+            </tr><tr>
+                <td class="mono">27313106549</td>
+                <td>2026-12-17 17:14:30</td>
+                <td>Buenos Aires</td>
+                <td>false</td>
+                <td>Error Debe ingresar 2 dígitos decimales después de la coma.</td>
+            </tr><tr>
                 <td class="mono">23203644469</td>
                 <td>2026-12-17 16:53:47</td>
                 <td>Buenos Aires Province</td>
@@ -18494,15 +18554,15 @@
     </div>
     <div class="kpi">
         <div class="label">CUITs únicos</div>
-        <div class="value v2" id="kpi-cuits">3688</div>
+        <div class="value v2" id="kpi-cuits">3681</div>
     </div>
     <div class="kpi">
         <div class="label">No duplicados</div>
-        <div class="value v3" id="kpi-no-dup">9087</div>
+        <div class="value v3" id="kpi-no-dup">9092</div>
     </div>
     <div class="kpi">
         <div class="label">Duplicados</div>
-        <div class="value v4" id="kpi-dup">913</div>
+        <div class="value v4" id="kpi-dup">908</div>
     </div>
     
         <div class="kpi">
@@ -18541,7 +18601,7 @@
 
 <div class="section">
     <div class="tabs">
-        <div class="tab active" onclick="switchTab('no-dup')">Sin duplicados (<span id="tab-count-no-dup">9087</span>)</div>
+        <div class="tab active" onclick="switchTab('no-dup')">Sin duplicados (<span id="tab-count-no-dup">9092</span>)</div>
         <div class="tab" onclick="switchTab('all')">Con duplicados (<span id="tab-count-all">10000</span>)</div>
     </div>
 
@@ -18577,6 +18637,594 @@
                     </tr>
                 </thead>
                 <tbody><tr>
+                <td class="mono">20362885168</td>
+                <td>2026-12-18 10:57:08</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Buenos Aires</td>
+                <td class="dgr-err">Error login</td>
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20223569448</td>
+                <td>2026-12-18 10:54:29</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20302075396</td>
+                <td>2026-12-18 10:54:05</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Catamarca Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20180887831</td>
+                <td>2026-12-18 10:24:07</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20295081792</td>
+                <td>2026-12-18 10:14:52</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20168886609</td>
+                <td>2026-12-18 09:58:31</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20271779640</td>
+                <td>2026-12-18 09:13:38</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20134921669</td>
+                <td>2026-12-18 09:11:50</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20273320815</td>
+                <td>2026-12-18 09:07:00</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20272164259</td>
+                <td>2026-12-18 08:58:42</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20259254702</td>
+                <td>2026-12-18 08:55:16</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20227071037</td>
+                <td>2026-12-18 08:35:47</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20144116519</td>
+                <td>2026-12-18 08:25:43</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Cordoba Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20116450632</td>
+                <td>2026-12-18 07:42:07</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20125672265</td>
+                <td>2026-12-18 07:22:15</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20241975372</td>
+                <td>2026-12-18 07:20:03</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20344453528</td>
+                <td>2026-12-18 06:23:35</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                <td class="dgr-err">Error login</td>
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20130938028</td>
+                <td>2026-12-18 06:12:52</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Santa Fe Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20201998698</td>
+                <td>2026-12-18 00:37:45</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20356419724</td>
+                <td>2026-12-18 00:09:01</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Santa Fe Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20337375686</td>
+                <td>2026-12-17 23:56:34</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20352752216</td>
+                <td>2026-12-17 23:31:49</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20131125586</td>
+                <td>2026-12-17 23:08:29</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Neuquen Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20349773172</td>
+                <td>2026-12-17 22:27:52</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20227148625</td>
+                <td>2026-12-17 22:15:03</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>San Juan Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20078879867</td>
+                <td>2026-12-17 22:00:09</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20259594929</td>
+                <td>2026-12-17 20:55:48</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Cordoba Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20359940778</td>
+                <td>2026-12-17 20:39:28</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20326715426</td>
+                <td>2026-12-17 20:31:59</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Rio Negro Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20078422743</td>
+                <td>2026-12-17 19:19:30</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20172988319</td>
+                <td>2026-12-17 19:09:49</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20182114775</td>
+                <td>2026-12-17 19:09:24</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20302761559</td>
+                <td>2026-12-17 19:03:39</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20293314056</td>
+                <td>2026-12-17 18:59:42</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20127476846</td>
+                <td>2026-12-17 18:59:34</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20295013908</td>
+                <td>2026-12-17 18:55:09</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">27939621909</td>
+                <td>2026-12-17 18:46:08</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20258116438</td>
+                <td>2026-12-17 18:36:30</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20292030364</td>
+                <td>2026-12-17 18:30:11</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Cordoba Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20237055587</td>
+                <td>2026-12-17 18:27:31</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20140133753</td>
+                <td>2026-12-17 18:25:43</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20345933167</td>
+                <td>2026-12-17 18:12:35</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20267772038</td>
+                <td>2026-12-17 18:08:09</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20208732626</td>
+                <td>2026-12-17 18:07:42</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Cordoba Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20109637077</td>
+                <td>2026-12-17 17:59:36</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20337216189</td>
+                <td>2026-12-17 17:53:12</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20146248927</td>
+                <td>2026-12-17 17:21:15</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Cordoba Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20214190312</td>
+                <td>2026-12-17 17:17:56</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Santa Fe Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20124255547</td>
+                <td>2026-12-17 17:02:49</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
                 <td class="mono">20082806270</td>
                 <td>2026-12-17 16:59:54</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -18639,6 +19287,18 @@
             </tr><tr>
                 <td class="mono">20233723178</td>
                 <td>2026-12-17 16:33:40</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20114580598</td>
+                <td>2026-12-17 16:32:37</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires Province</td>
                 <td class="dgr-err">Error login</td>
@@ -18855,18 +19515,6 @@
             </tr><tr>
                 <td class="mono">20220225144</td>
                 <td>2026-12-17 13:12:04</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Buenos Aires Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
-                <td class="mono">20374319095</td>
-                <td>2026-12-17 13:09:13</td>
                 <td><code>Presentar y Generar Pago</code></td>
                 <td>Buenos Aires Province</td>
                 <td class="dgr-err">Error login</td>
@@ -23257,18 +23905,6 @@
                 <td>No</td>
                 <td class="dgr-err">Error login</td>
             </tr><tr>
-                <td class="mono">20376060072</td>
-                <td>2026-12-15 17:04:17</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Buenos Aires</td>
-                <td class="dgr-err">Error login</td>
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
                 <td class="mono">20181552426</td>
                 <td>2026-12-15 17:04:00</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -23657,18 +24293,6 @@
                 <td>2026-12-15 15:44:49</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires</td>
-                <td class="dgr-err">Error login</td>
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
-                <td class="mono">20374326571</td>
-                <td>2026-12-15 15:44:22</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires Province</td>
                 <td class="dgr-err">Error login</td>
                 <td>false</td>
                 <td></td>
@@ -30505,18 +31129,6 @@
                 <td>No</td>
                 <td class="dgr-err">Error login</td>
             </tr><tr>
-                <td class="mono">20374393996</td>
-                <td>2026-12-11 18:16:35</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Cordoba Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
                 <td class="mono">20136776712</td>
                 <td>2026-12-11 18:11:06</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -33805,18 +34417,6 @@
                 <td>No</td>
                 <td class="dgr-err">Error login</td>
             </tr><tr>
-                <td class="mono">20376598080</td>
-                <td>2026-12-09 13:46:37</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires</td>
-                <td class="dgr-err">Error login</td>
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
                 <td class="mono">20226503715</td>
                 <td>2026-12-09 13:42:56</td>
                 <td><code>Presentar y Salir</code></td>
@@ -33931,18 +34531,6 @@
                 <td>Santa Cruz Province</td>
                 <td class="dgr-err">Error login</td>
                 <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
-                <td class="mono">20374173511</td>
-                <td>2026-12-09 12:42:32</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>false</td>
                 <td></td>
                 <td></td>
                 <td></td>
@@ -36013,18 +36601,6 @@
                 <td>No</td>
                 <td class="dgr-err">Error login</td>
             </tr><tr>
-                <td class="mono">20374203275</td>
-                <td>2026-12-04 14:31:43</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Salta Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
                 <td class="mono">20231743317</td>
                 <td>2026-12-04 14:24:51</td>
                 <td><code>Presentar y Salir</code></td>
@@ -36089,18 +36665,6 @@
                 <td>2026-12-04 11:52:31</td>
                 <td><code>Presentar y Generar Pago</code></td>
                 <td>Cordoba Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
-                <td class="mono">20374013174</td>
-                <td>2026-12-04 11:38:12</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Neuquen Province</td>
                 <td class="dgr-err">Error login</td>
                 <td>true</td>
                 <td></td>
@@ -37825,18 +38389,6 @@
                 <td>No</td>
                 <td class="dgr-err">Error login</td>
             </tr><tr>
-                <td class="mono">20375401607</td>
-                <td>2026-11-25 08:44:23</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
                 <td class="mono">20355454488</td>
                 <td>2026-11-25 08:09:12</td>
                 <td><code>Presentar y Salir</code></td>
@@ -39548,18 +40100,6 @@
                 <td class="dgr-err">Error login</td>
                 <td>false</td>
                 <td>5</td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
-                <td class="mono">20374326571</td>
-                <td>2026-11-18 20:03:15</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Buenos Aires Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>true</td>
-                <td></td>
                 <td></td>
                 <td></td>
                 <td>No</td>
@@ -41750,24 +42290,24 @@
                 <td>No</td>
                 <td class="dgr-err">Error login</td>
             </tr><tr>
-                <td class="mono">20049926805</td>
-                <td>2026-11-17 15:29:59</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Santa Fe Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
                 <td class="mono">20358641181</td>
                 <td>2026-11-17 15:29:59</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires Province</td>
                 <td class="dgr-err">Error login</td>
                 <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
+                <td class="mono">20049926805</td>
+                <td>2026-11-17 15:29:59</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Santa Fe Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>true</td>
                 <td></td>
                 <td></td>
                 <td></td>
@@ -44162,6 +44702,18 @@
                 <td>No</td>
                 <td class="dgr-err">Error login</td>
             </tr><tr>
+                <td class="mono">20238569673</td>
+                <td>2026-11-16 16:31:51</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-err">Error login</td>
+            </tr><tr>
                 <td class="mono">20237038437</td>
                 <td>2026-11-16 16:31:51</td>
                 <td><code>Presentar y Salir</code></td>
@@ -44174,8 +44726,8 @@
                 <td>No</td>
                 <td class="dgr-err">Error login</td>
             </tr><tr>
-                <td class="mono">20238569673</td>
-                <td>2026-11-16 16:31:51</td>
+                <td class="mono">20208925254</td>
+                <td>2026-11-16 16:28:45</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires Province</td>
                 <td class="dgr-err">Error login</td>
@@ -44192,18 +44744,6 @@
                 <td>Buenos Aires Province</td>
                 <td class="dgr-err">Error login</td>
                 <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
-                <td class="mono">20208925254</td>
-                <td>2026-11-16 16:28:45</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>false</td>
                 <td></td>
                 <td></td>
                 <td></td>
@@ -46358,7 +46898,7 @@
                 <td>No</td>
                 <td class="dgr-err">Error login</td>
             </tr><tr>
-                <td class="mono">20061029797</td>
+                <td class="mono">20300592342</td>
                 <td>2026-11-16 09:18:26</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires Province</td>
@@ -46370,7 +46910,7 @@
                 <td>No</td>
                 <td class="dgr-err">Error login</td>
             </tr><tr>
-                <td class="mono">20300592342</td>
+                <td class="mono">20061029797</td>
                 <td>2026-11-16 09:18:26</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires Province</td>
@@ -47408,18 +47948,6 @@
                 <td>Buenos Aires Province</td>
                 <td class="dgr-err">Error login</td>
                 <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
-                <td class="mono">20376879012</td>
-                <td>2026-11-13 23:47:03</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Buenos Aires</td>
-                <td class="dgr-err">Error login</td>
-                <td>true</td>
                 <td></td>
                 <td></td>
                 <td></td>
@@ -50822,18 +51350,6 @@
                 <td>No</td>
                 <td class="dgr-err">Error login</td>
             </tr><tr>
-                <td class="mono">20377588186</td>
-                <td>2026-11-12 14:17:36</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>La Pampa Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
                 <td class="mono">20148353825</td>
                 <td>2026-11-12 14:15:19</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -50862,18 +51378,6 @@
                 <td>2026-11-12 13:59:57</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Rio Negro Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
-                <td class="mono">20374896831</td>
-                <td>2026-11-12 13:57:50</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires Province</td>
                 <td class="dgr-err">Error login</td>
                 <td>false</td>
                 <td></td>
@@ -52998,18 +53502,6 @@
                 <td>2026-11-11 13:28:01</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Neuquen Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
-                <td class="mono">20376598080</td>
-                <td>2026-11-11 13:16:19</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires</td>
                 <td class="dgr-err">Error login</td>
                 <td>false</td>
                 <td></td>
@@ -55262,18 +55754,6 @@
                 <td>No</td>
                 <td class="dgr-err">Error login</td>
             </tr><tr>
-                <td class="mono">20376776450</td>
-                <td>2026-11-10 09:37:49</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Santa Fe Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
                 <td class="mono">20180887831</td>
                 <td>2026-11-10 09:28:45</td>
                 <td><code>Presentar y Salir</code></td>
@@ -55588,18 +56068,6 @@
             </tr><tr>
                 <td class="mono">20063096033</td>
                 <td>2026-11-09 17:16:01</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Cordoba Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
-                <td class="mono">20374393996</td>
-                <td>2026-11-09 17:12:16</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Cordoba Province</td>
                 <td class="dgr-err">Error login</td>
@@ -56942,18 +57410,6 @@
                 <td>No</td>
                 <td class="dgr-err">Error login</td>
             </tr><tr>
-                <td class="mono">20377628137</td>
-                <td>2026-11-06 07:46:03</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
                 <td class="mono">20230744050</td>
                 <td>2026-11-06 00:09:16</td>
                 <td><code>Presentar y Salir</code></td>
@@ -58094,18 +58550,6 @@
                 <td>No</td>
                 <td class="dgr-err">Error login</td>
             </tr><tr>
-                <td class="mono">20374013174</td>
-                <td>2026-11-04 09:31:17</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Neuquen Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
                 <td class="mono">20062968746</td>
                 <td>2026-11-04 08:55:53</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -58686,18 +59130,6 @@
                 <td>2026-11-03 08:16:22</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
-                <td class="mono">20374203275</td>
-                <td>2026-11-03 07:12:56</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires</td>
                 <td class="dgr-err">Error login</td>
                 <td>true</td>
                 <td></td>
@@ -63086,18 +63518,6 @@
                 <td>No</td>
                 <td class="dgr-err">Error login</td>
             </tr><tr>
-                <td class="mono">20375852749</td>
-                <td>2026-10-14 19:51:52</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Corrientes Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
                 <td class="mono">20357694915</td>
                 <td>2026-10-14 19:47:31</td>
                 <td><code>Presentar y Salir</code></td>
@@ -63416,18 +63836,6 @@
                 <td>Buenos Aires Province</td>
                 <td class="dgr-err">Error login</td>
                 <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
-                <td class="mono">20374896831</td>
-                <td>2026-10-14 15:06:59</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Buenos Aires Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>true</td>
                 <td></td>
                 <td></td>
                 <td></td>
@@ -64610,18 +65018,6 @@
                 <td>No</td>
                 <td class="dgr-err">Error login</td>
             </tr><tr>
-                <td class="mono">20374393996</td>
-                <td>2026-10-13 18:18:58</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Cordoba Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
                 <td class="mono">20148260657</td>
                 <td>2026-10-13 18:18:03</td>
                 <td><code>Presentar y Salir</code></td>
@@ -64998,18 +65394,6 @@
                 <td>2026-10-13 13:04:17</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Cordoba Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
-                <td class="mono">20377588186</td>
-                <td>2026-10-13 12:48:26</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>La Pampa Province</td>
                 <td class="dgr-err">Error login</td>
                 <td>false</td>
                 <td></td>
@@ -67286,18 +67670,6 @@
                 <td>No</td>
                 <td class="dgr-err">Error login</td>
             </tr><tr>
-                <td class="mono">20374013174</td>
-                <td>2026-10-07 12:20:29</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Neuquen Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
                 <td class="mono">20188251537</td>
                 <td>2026-10-07 12:14:30</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -68456,18 +68828,6 @@
                 <td>Santa Fe Province</td>
                 <td class="dgr-err">Error login</td>
                 <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
-                <td class="mono">20374203275</td>
-                <td>2026-09-23 13:32:45</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Salta Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>true</td>
                 <td></td>
                 <td></td>
                 <td></td>
@@ -70538,18 +70898,6 @@
                 <td>No</td>
                 <td class="dgr-err">Error login</td>
             </tr><tr>
-                <td class="mono">20375852749</td>
-                <td>2026-09-15 19:04:04</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Corrientes Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
                 <td class="mono">20285294100</td>
                 <td>2026-09-15 19:00:40</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -71442,18 +71790,6 @@
                 <td>2026-09-15 09:45:33</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Santa Fe Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>$0,00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
-                <td class="mono">20374393996</td>
-                <td>2026-09-15 09:39:59</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Cordoba Province</td>
                 <td class="dgr-err">Error login</td>
                 <td>$0,00</td>
                 <td></td>
@@ -72374,18 +72710,6 @@
                 <td>No</td>
                 <td class="dgr-err">Error login</td>
             </tr><tr>
-                <td class="mono">20374896831</td>
-                <td>2026-09-14 13:39:08</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>$0,00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
                 <td class="mono">20125243704</td>
                 <td>2026-09-14 13:38:14</td>
                 <td><code>Presentar y Salir</code></td>
@@ -72404,18 +72728,6 @@
                 <td>Neuquen Province</td>
                 <td class="dgr-err">Error login</td>
                 <td>$641.061,09</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
-                <td class="mono">20377588186</td>
-                <td>2026-09-14 13:22:50</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>La Pampa Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>$0,00</td>
                 <td></td>
                 <td></td>
                 <td></td>
@@ -76250,18 +76562,6 @@
                 <td>No</td>
                 <td class="dgr-err">Error login</td>
             </tr><tr>
-                <td class="mono">20374013174</td>
-                <td>2026-09-02 12:00:07</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Neuquen Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>$106.224,74</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-err">Error login</td>
-            </tr><tr>
                 <td class="mono">20061437259</td>
                 <td>2026-09-02 11:46:25</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -78650,18 +78950,6 @@
                 <td>No</td>
                 <td class="dgr-si">Sí</td>
             </tr><tr>
-                <td class="mono">20375852749</td>
-                <td>2026-08-18 09:33:38</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Corrientes Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>$0,00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-si">Sí</td>
-            </tr><tr>
                 <td class="mono">20267352705</td>
                 <td>2026-08-18 09:11:25</td>
                 <td><code>Presentar y Salir</code></td>
@@ -78690,18 +78978,6 @@
                 <td>2026-08-18 08:59:53</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Rio Negro Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>$0,00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-si">Sí</td>
-            </tr><tr>
-                <td class="mono">20374393996</td>
-                <td>2026-08-18 08:53:47</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Cordoba Province</td>
                 <td class="dgr-err">Error login</td>
                 <td>$0,00</td>
                 <td></td>
@@ -79478,18 +79754,6 @@
                 <td>No</td>
                 <td class="dgr-si">Sí</td>
             </tr><tr>
-                <td class="mono">20374896831</td>
-                <td>2026-08-14 16:31:25</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>$0,00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-si">Sí</td>
-            </tr><tr>
                 <td class="mono">20210143530</td>
                 <td>2026-08-14 16:27:00</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -79802,18 +80066,6 @@
                 <td>No</td>
                 <td class="dgr-si">Sí</td>
             </tr><tr>
-                <td class="mono">20377588186</td>
-                <td>2026-08-14 12:39:44</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>La Pampa Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>$0,00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-si">Sí</td>
-            </tr><tr>
                 <td class="mono">20358885463</td>
                 <td>2026-08-14 12:37:53</td>
                 <td><code>Presentar y Salir</code></td>
@@ -79886,18 +80138,6 @@
                 <td>No</td>
                 <td class="dgr-si">Sí</td>
             </tr><tr>
-                <td class="mono">20374671392</td>
-                <td>2026-08-14 11:53:42</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Entre Rios Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>$0,00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-si">Sí</td>
-            </tr><tr>
                 <td class="mono">20102350546</td>
                 <td>2026-08-14 11:36:15</td>
                 <td><code>Presentar y Salir</code></td>
@@ -79928,18 +80168,6 @@
                 <td>Santiago del Estero Province</td>
                 <td class="dgr-err">Error login</td>
                 <td>$0,00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-si">Sí</td>
-            </tr><tr>
-                <td class="mono">20375506190</td>
-                <td>2026-08-14 11:19:15</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Neuquen Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>$256.023,21</td>
                 <td></td>
                 <td></td>
                 <td></td>
@@ -82542,18 +82770,6 @@
                 <td>2026-08-11 15:36:29</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Rio Negro Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>$0,00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-si">Sí</td>
-            </tr><tr>
-                <td class="mono">20374091523</td>
-                <td>2026-08-11 15:34:18</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Santa Fe Province</td>
                 <td class="dgr-err">Error login</td>
                 <td>$0,00</td>
                 <td></td>
@@ -85514,18 +85730,6 @@
                 <td>No</td>
                 <td class="dgr-si">Sí</td>
             </tr><tr>
-                <td class="mono">20375852749</td>
-                <td>2026-07-17 12:33:26</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Corrientes Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>$0,00</td>
-                <td>5</td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-si">Sí</td>
-            </tr><tr>
                 <td class="mono">20233489809</td>
                 <td>2026-07-17 12:28:14</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -86834,18 +87038,6 @@
                 <td>No</td>
                 <td class="dgr-si">Sí</td>
             </tr><tr>
-                <td class="mono">20375506190</td>
-                <td>2026-07-15 11:02:00</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Neuquen Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>$36.038,27</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-si">Sí</td>
-            </tr><tr>
                 <td class="mono">20127517631</td>
                 <td>2026-07-15 10:49:15</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -86901,18 +87093,6 @@
                 <td class="dgr-err">Error login</td>
                 <td>$72.381,73</td>
                 <td>5</td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-si">Sí</td>
-            </tr><tr>
-                <td class="mono">20376281893</td>
-                <td>2026-07-15 09:49:30</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Cordoba Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>$0,00</td>
-                <td>vacio</td>
                 <td></td>
                 <td></td>
                 <td>No</td>
@@ -88845,18 +89025,6 @@
                 <td class="dgr-err">Error login</td>
                 <td>$0,00</td>
                 <td>5</td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-si">Sí</td>
-            </tr><tr>
-                <td class="mono">20374393996</td>
-                <td>2026-07-08 11:32:57</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Cordoba Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>$0,00</td>
-                <td></td>
                 <td></td>
                 <td></td>
                 <td>No</td>
@@ -91190,18 +91358,6 @@
                 <td>No</td>
                 <td class="dgr-si">Sí</td>
             </tr><tr>
-                <td class="mono">20375506190</td>
-                <td>2026-06-16 12:27:07</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Neuquen Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>$265.067,21</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-si">Sí</td>
-            </tr><tr>
                 <td class="mono">20282411610</td>
                 <td>2026-06-16 12:06:14</td>
                 <td><code>Presentar y Salir</code></td>
@@ -92362,18 +92518,6 @@
                 <td class="dgr-err">Error login</td>
                 <td>$0,00</td>
                 <td>5</td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-si">Sí</td>
-            </tr><tr>
-                <td class="mono">20377588186</td>
-                <td>2026-06-12 12:30:30</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>La Pampa Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>$0,00</td>
-                <td></td>
                 <td></td>
                 <td></td>
                 <td>No</td>
@@ -95764,18 +95908,6 @@
                 <td>No</td>
                 <td class="dgr-si">Sí</td>
             </tr><tr>
-                <td class="mono">20375506190</td>
-                <td>2026-05-15 10:37:35</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Neuquen Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>$444.946,50</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-si">Sí</td>
-            </tr><tr>
                 <td class="mono">20149750496</td>
                 <td>2026-05-15 10:33:03</td>
                 <td><code>Presentar y Salir</code></td>
@@ -96755,18 +96887,6 @@
                 <td class="dgr-err">Error login</td>
                 <td>$61.005,69</td>
                 <td>vacio</td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-si">Sí</td>
-            </tr><tr>
-                <td class="mono">20377588186</td>
-                <td>2026-05-13 11:48:39</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>La Pampa Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>$0,00</td>
-                <td></td>
                 <td></td>
                 <td></td>
                 <td>No</td>
@@ -109408,24 +109528,24 @@
                 <td>No</td>
                 <td class="dgr-si">Sí</td>
             </tr><tr>
-                <td class="mono">27145793667</td>
-                <td>2026-03-13 11:52:47</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Cordoba Province</td>
-                <td class="dgr-err">Error login</td>
-                <td>$282.206,28</td>
-                <td>5</td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                <td class="dgr-si">Sí</td>
-            </tr><tr>
                 <td class="mono">27128377323</td>
                 <td>2026-03-13 11:52:47</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Santa Fe Province</td>
                 <td class="dgr-err">Error login</td>
                 <td>$0,00</td>
+                <td>5</td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                <td class="dgr-si">Sí</td>
+            </tr><tr>
+                <td class="mono">27145793667</td>
+                <td>2026-03-13 11:52:47</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Cordoba Province</td>
+                <td class="dgr-err">Error login</td>
+                <td>$282.206,28</td>
                 <td>5</td>
                 <td></td>
                 <td></td>
@@ -127660,6 +127780,606 @@
                     </tr>
                 </thead>
                 <tbody><tr>
+                <td class="mono">20362885168</td>
+                <td>2026-12-18 10:57:08</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Buenos Aires</td>
+                
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20223569448</td>
+                <td>2026-12-18 10:54:29</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20302075396</td>
+                <td>2026-12-18 10:54:05</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Catamarca Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20180887831</td>
+                <td>2026-12-18 10:24:07</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20295081792</td>
+                <td>2026-12-18 10:14:52</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20168886609</td>
+                <td>2026-12-18 09:58:31</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20271779640</td>
+                <td>2026-12-18 09:13:38</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20134921669</td>
+                <td>2026-12-18 09:11:50</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr class="dup">
+                <td class="mono">20134921669</td>
+                <td>2026-12-18 09:11:36</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>Sí</td>
+                
+            </tr><tr>
+                <td class="mono">20273320815</td>
+                <td>2026-12-18 09:07:00</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20272164259</td>
+                <td>2026-12-18 08:58:42</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20259254702</td>
+                <td>2026-12-18 08:55:16</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20227071037</td>
+                <td>2026-12-18 08:35:47</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20144116519</td>
+                <td>2026-12-18 08:25:43</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Cordoba Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20116450632</td>
+                <td>2026-12-18 07:42:07</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20125672265</td>
+                <td>2026-12-18 07:22:15</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20241975372</td>
+                <td>2026-12-18 07:20:03</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20344453528</td>
+                <td>2026-12-18 06:23:35</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20130938028</td>
+                <td>2026-12-18 06:12:52</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Santa Fe Province</td>
+                
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20201998698</td>
+                <td>2026-12-18 00:37:45</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20356419724</td>
+                <td>2026-12-18 00:09:01</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Santa Fe Province</td>
+                
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20337375686</td>
+                <td>2026-12-17 23:56:34</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20352752216</td>
+                <td>2026-12-17 23:31:49</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20131125586</td>
+                <td>2026-12-17 23:08:29</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Neuquen Province</td>
+                
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20349773172</td>
+                <td>2026-12-17 22:27:52</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20227148625</td>
+                <td>2026-12-17 22:15:03</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>San Juan Province</td>
+                
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20078879867</td>
+                <td>2026-12-17 22:00:09</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20259594929</td>
+                <td>2026-12-17 20:55:48</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Cordoba Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20359940778</td>
+                <td>2026-12-17 20:39:28</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20326715426</td>
+                <td>2026-12-17 20:31:59</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Rio Negro Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20078422743</td>
+                <td>2026-12-17 19:19:30</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20172988319</td>
+                <td>2026-12-17 19:09:49</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20182114775</td>
+                <td>2026-12-17 19:09:24</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20302761559</td>
+                <td>2026-12-17 19:03:39</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20293314056</td>
+                <td>2026-12-17 18:59:42</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20127476846</td>
+                <td>2026-12-17 18:59:34</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20295013908</td>
+                <td>2026-12-17 18:55:09</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">27939621909</td>
+                <td>2026-12-17 18:46:08</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20258116438</td>
+                <td>2026-12-17 18:36:30</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20292030364</td>
+                <td>2026-12-17 18:30:11</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Cordoba Province</td>
+                
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20237055587</td>
+                <td>2026-12-17 18:27:31</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20140133753</td>
+                <td>2026-12-17 18:25:43</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20345933167</td>
+                <td>2026-12-17 18:12:35</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20267772038</td>
+                <td>2026-12-17 18:08:09</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20208732626</td>
+                <td>2026-12-17 18:07:42</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Cordoba Province</td>
+                
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20109637077</td>
+                <td>2026-12-17 17:59:36</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20337216189</td>
+                <td>2026-12-17 17:53:12</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20146248927</td>
+                <td>2026-12-17 17:21:15</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Cordoba Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20214190312</td>
+                <td>2026-12-17 17:17:56</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Santa Fe Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20124255547</td>
+                <td>2026-12-17 17:02:49</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
                 <td class="mono">20082806270</td>
                 <td>2026-12-17 16:59:54</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -127722,6 +128442,18 @@
             </tr><tr>
                 <td class="mono">20233723178</td>
                 <td>2026-12-17 16:33:40</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20114580598</td>
+                <td>2026-12-17 16:32:37</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires Province</td>
                 
@@ -127938,18 +128670,6 @@
             </tr><tr>
                 <td class="mono">20220225144</td>
                 <td>2026-12-17 13:12:04</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Buenos Aires Province</td>
-                
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20374319095</td>
-                <td>2026-12-17 13:09:13</td>
                 <td><code>Presentar y Generar Pago</code></td>
                 <td>Buenos Aires Province</td>
                 
@@ -132508,18 +133228,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20376060072</td>
-                <td>2026-12-15 17:04:17</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Buenos Aires</td>
-                
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20181552426</td>
                 <td>2026-12-15 17:04:00</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -132920,18 +133628,6 @@
                 <td>2026-12-15 15:44:49</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires</td>
-                
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20374326571</td>
-                <td>2026-12-15 15:44:22</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires Province</td>
                 
                 <td>false</td>
                 <td></td>
@@ -140032,18 +140728,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20374393996</td>
-                <td>2026-12-11 18:16:35</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Cordoba Province</td>
-                
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20136776712</td>
                 <td>2026-12-11 18:11:06</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -143380,18 +144064,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20376598080</td>
-                <td>2026-12-09 13:46:37</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires</td>
-                
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20226503715</td>
                 <td>2026-12-09 13:42:56</td>
                 <td><code>Presentar y Salir</code></td>
@@ -143506,18 +144178,6 @@
                 <td>Santa Cruz Province</td>
                 
                 <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20374173511</td>
-                <td>2026-12-09 12:42:32</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires Province</td>
-                
-                <td>false</td>
                 <td></td>
                 <td></td>
                 <td></td>
@@ -145660,18 +146320,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20374203275</td>
-                <td>2026-12-04 14:31:43</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Salta Province</td>
-                
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20231743317</td>
                 <td>2026-12-04 14:24:51</td>
                 <td><code>Presentar y Salir</code></td>
@@ -145736,18 +146384,6 @@
                 <td>2026-12-04 11:52:31</td>
                 <td><code>Presentar y Generar Pago</code></td>
                 <td>Cordoba Province</td>
-                
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20374013174</td>
-                <td>2026-12-04 11:38:12</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Neuquen Province</td>
                 
                 <td>true</td>
                 <td></td>
@@ -147604,18 +148240,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20375401607</td>
-                <td>2026-11-25 08:44:23</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires Province</td>
-                
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20355454488</td>
                 <td>2026-11-25 08:09:12</td>
                 <td><code>Presentar y Salir</code></td>
@@ -147930,7 +148554,7 @@
             </tr><tr class="dup">
                 <td class="mono">20266440805</td>
                 <td>2026-11-22 18:28:23</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Buenos Aires Province</td>
                 
                 <td>true</td>
@@ -147942,7 +148566,7 @@
             </tr><tr class="dup">
                 <td class="mono">20266440805</td>
                 <td>2026-11-22 18:28:23</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires Province</td>
                 
                 <td>true</td>
@@ -149524,18 +150148,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20374326571</td>
-                <td>2026-11-18 20:03:15</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Buenos Aires Province</td>
-                
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20076861995</td>
                 <td>2026-11-18 20:03:00</td>
                 <td><code>Presentar y Salir</code></td>
@@ -149850,7 +150462,7 @@
             </tr><tr class="dup">
                 <td class="mono">20077664905</td>
                 <td>2026-11-18 17:55:59</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Buenos Aires Province</td>
                 
                 <td>true</td>
@@ -149862,7 +150474,7 @@
             </tr><tr class="dup">
                 <td class="mono">20077664905</td>
                 <td>2026-11-18 17:55:59</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires Province</td>
                 
                 <td>true</td>
@@ -150523,7 +151135,7 @@
             </tr><tr class="dup">
                 <td class="mono">20344453528</td>
                 <td>2026-11-18 11:37:06</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Buenos Aires</td>
                 
                 <td>true</td>
@@ -150535,7 +151147,7 @@
             </tr><tr class="dup">
                 <td class="mono">20344453528</td>
                 <td>2026-11-18 11:37:06</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires</td>
                 
                 <td>true</td>
@@ -152021,24 +152633,24 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20049926805</td>
-                <td>2026-11-17 15:29:59</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Santa Fe Province</td>
-                
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20358641181</td>
                 <td>2026-11-17 15:29:59</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires Province</td>
                 
                 <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">20049926805</td>
+                <td>2026-11-17 15:29:59</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Santa Fe Province</td>
+                
+                <td>true</td>
                 <td></td>
                 <td></td>
                 <td></td>
@@ -154063,7 +154675,7 @@
             </tr><tr class="dup">
                 <td class="mono">20125672265</td>
                 <td>2026-11-16 18:04:00</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires Province</td>
                 
                 <td>true</td>
@@ -154075,7 +154687,7 @@
             </tr><tr class="dup">
                 <td class="mono">20125672265</td>
                 <td>2026-11-16 18:04:00</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Buenos Aires Province</td>
                 
                 <td>true</td>
@@ -154252,18 +154864,6 @@
                 <td></td>
                 <td>No</td>
                 
-            </tr><tr class="dup">
-                <td class="mono">20207527875</td>
-                <td>2026-11-16 17:16:43</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires</td>
-                
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>Sí</td>
-                
             </tr><tr>
                 <td class="mono">20207527875</td>
                 <td>2026-11-16 17:16:43</td>
@@ -154275,6 +154875,18 @@
                 <td></td>
                 <td></td>
                 <td>No</td>
+                
+            </tr><tr class="dup">
+                <td class="mono">20207527875</td>
+                <td>2026-11-16 17:16:43</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires</td>
+                
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>Sí</td>
                 
             </tr><tr>
                 <td class="mono">20335331355</td>
@@ -154435,7 +155047,7 @@
             </tr><tr class="dup">
                 <td class="mono">20367784610</td>
                 <td>2026-11-16 16:51:00</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires Province</td>
                 
                 <td>true</td>
@@ -154447,7 +155059,7 @@
             </tr><tr class="dup">
                 <td class="mono">20367784610</td>
                 <td>2026-11-16 16:51:00</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Buenos Aires Province</td>
                 
                 <td>true</td>
@@ -154601,6 +155213,18 @@
                 <td>No</td>
                 
             </tr><tr>
+                <td class="mono">20238569673</td>
+                <td>2026-11-16 16:31:51</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Buenos Aires Province</td>
+                
+                <td>false</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
                 <td class="mono">20237038437</td>
                 <td>2026-11-16 16:31:51</td>
                 <td><code>Presentar y Salir</code></td>
@@ -154613,8 +155237,8 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20238569673</td>
-                <td>2026-11-16 16:31:51</td>
+                <td class="mono">20208925254</td>
+                <td>2026-11-16 16:28:45</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires Province</td>
                 
@@ -154631,18 +155255,6 @@
                 <td>Buenos Aires Province</td>
                 
                 <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20208925254</td>
-                <td>2026-11-16 16:28:45</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires Province</td>
-                
-                <td>false</td>
                 <td></td>
                 <td></td>
                 <td></td>
@@ -155815,7 +156427,7 @@
             </tr><tr class="dup">
                 <td class="mono">20142133181</td>
                 <td>2026-11-16 12:27:02</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Neuquen Province</td>
                 
                 <td>true</td>
@@ -155827,7 +156439,7 @@
             </tr><tr class="dup">
                 <td class="mono">20142133181</td>
                 <td>2026-11-16 12:27:02</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Neuquen Province</td>
                 
                 <td>true</td>
@@ -156941,7 +157553,7 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20061029797</td>
+                <td class="mono">20300592342</td>
                 <td>2026-11-16 09:18:26</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires Province</td>
@@ -156953,7 +157565,7 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20300592342</td>
+                <td class="mono">20061029797</td>
                 <td>2026-11-16 09:18:26</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires Province</td>
@@ -158135,18 +158747,6 @@
                 <td>Buenos Aires Province</td>
                 
                 <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20376879012</td>
-                <td>2026-11-13 23:47:03</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Buenos Aires</td>
-                
-                <td>true</td>
                 <td></td>
                 <td></td>
                 <td></td>
@@ -161609,18 +162209,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20377588186</td>
-                <td>2026-11-12 14:17:36</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>La Pampa Province</td>
-                
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20148353825</td>
                 <td>2026-11-12 14:15:19</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -161649,18 +162237,6 @@
                 <td>2026-11-12 13:59:57</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Rio Negro Province</td>
-                
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20374896831</td>
-                <td>2026-11-12 13:57:50</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires Province</td>
                 
                 <td>false</td>
                 <td></td>
@@ -163447,7 +164023,7 @@
             </tr><tr class="dup">
                 <td class="mono">20251548995</td>
                 <td>2026-11-11 16:11:24</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires</td>
                 
                 <td>true</td>
@@ -163459,7 +164035,7 @@
             </tr><tr class="dup">
                 <td class="mono">20251548995</td>
                 <td>2026-11-11 16:11:24</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Buenos Aires</td>
                 
                 <td>true</td>
@@ -163833,18 +164409,6 @@
                 <td>2026-11-11 13:28:01</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Neuquen Province</td>
-                
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20376598080</td>
-                <td>2026-11-11 13:16:19</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires</td>
                 
                 <td>false</td>
                 <td></td>
@@ -166133,18 +166697,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20376776450</td>
-                <td>2026-11-10 09:37:49</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Santa Fe Province</td>
-                
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20180887831</td>
                 <td>2026-11-10 09:28:45</td>
                 <td><code>Presentar y Salir</code></td>
@@ -166481,18 +167033,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20374393996</td>
-                <td>2026-11-09 17:12:16</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Cordoba Province</td>
-                
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20139371926</td>
                 <td>2026-11-09 16:44:37</td>
                 <td><code>Presentar y Salir</code></td>
@@ -166639,7 +167179,7 @@
             </tr><tr class="dup">
                 <td class="mono">20167117326</td>
                 <td>2026-11-09 12:41:42</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires</td>
                 
                 <td>true</td>
@@ -166651,7 +167191,7 @@
             </tr><tr class="dup">
                 <td class="mono">20167117326</td>
                 <td>2026-11-09 12:41:42</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Buenos Aires</td>
                 
                 <td>true</td>
@@ -167873,18 +168413,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20377628137</td>
-                <td>2026-11-06 07:46:03</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires Province</td>
-                
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20230744050</td>
                 <td>2026-11-06 00:09:16</td>
                 <td><code>Presentar y Salir</code></td>
@@ -169073,18 +169601,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20374013174</td>
-                <td>2026-11-04 09:31:17</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Neuquen Province</td>
-                
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20062968746</td>
                 <td>2026-11-04 08:55:53</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -169683,54 +170199,6 @@
                 <td></td>
                 <td></td>
                 <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20374203275</td>
-                <td>2026-11-03 07:12:56</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires</td>
-                
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr class="dup">
-                <td class="mono">20374203275</td>
-                <td>2026-11-03 07:02:11</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Buenos Aires</td>
-                
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>Sí</td>
-                
-            </tr><tr class="dup">
-                <td class="mono">20374203275</td>
-                <td>2026-11-03 07:01:34</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires</td>
-                
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>Sí</td>
-                
-            </tr><tr class="dup">
-                <td class="mono">20374203275</td>
-                <td>2026-11-03 07:01:16</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires</td>
-                
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>Sí</td>
                 
             </tr><tr>
                 <td class="mono">20292078812</td>
@@ -170407,7 +170875,7 @@
             </tr><tr class="dup">
                 <td class="mono">20242764146</td>
                 <td>2026-10-28 11:40:47</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>La Pampa Province</td>
                 
                 <td>true</td>
@@ -170419,7 +170887,7 @@
             </tr><tr class="dup">
                 <td class="mono">20242764146</td>
                 <td>2026-10-28 11:40:47</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>La Pampa Province</td>
                 
                 <td>true</td>
@@ -170791,7 +171259,7 @@
             </tr><tr class="dup">
                 <td class="mono">20236008089</td>
                 <td>2026-10-21 16:16:06</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Buenos Aires Province</td>
                 
                 <td>true</td>
@@ -170803,7 +171271,7 @@
             </tr><tr class="dup">
                 <td class="mono">20236008089</td>
                 <td>2026-10-21 16:16:06</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires Province</td>
                 
                 <td>true</td>
@@ -172231,7 +172699,7 @@
             </tr><tr class="dup">
                 <td class="mono">20318782165</td>
                 <td>2026-10-16 16:53:02</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Rio Negro Province</td>
                 
                 <td>true</td>
@@ -172243,7 +172711,7 @@
             </tr><tr class="dup">
                 <td class="mono">20318782165</td>
                 <td>2026-10-16 16:53:02</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Rio Negro Province</td>
                 
                 <td>true</td>
@@ -174665,18 +175133,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20375852749</td>
-                <td>2026-10-14 19:51:52</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Corrientes Province</td>
-                
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20357694915</td>
                 <td>2026-10-14 19:47:31</td>
                 <td><code>Presentar y Salir</code></td>
@@ -174823,7 +175279,7 @@
             </tr><tr class="dup">
                 <td class="mono">20313467172</td>
                 <td>2026-10-14 17:25:24</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Buenos Aires Province</td>
                 
                 <td>true</td>
@@ -174835,7 +175291,7 @@
             </tr><tr class="dup">
                 <td class="mono">20313467172</td>
                 <td>2026-10-14 17:25:24</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires Province</td>
                 
                 <td>true</td>
@@ -174943,7 +175399,7 @@
             </tr><tr class="dup">
                 <td class="mono">20172387870</td>
                 <td>2026-10-14 16:47:51</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires</td>
                 
                 <td>true</td>
@@ -174955,7 +175411,7 @@
             </tr><tr class="dup">
                 <td class="mono">20172387870</td>
                 <td>2026-10-14 16:47:51</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Buenos Aires</td>
                 
                 <td>true</td>
@@ -175115,18 +175571,6 @@
                 <td>Buenos Aires Province</td>
                 
                 <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20374896831</td>
-                <td>2026-10-14 15:06:59</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Buenos Aires Province</td>
-                
-                <td>true</td>
                 <td></td>
                 <td></td>
                 <td></td>
@@ -175435,7 +175879,7 @@
             </tr><tr class="dup">
                 <td class="mono">20284882947</td>
                 <td>2026-10-14 11:56:00</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires</td>
                 
                 <td>true</td>
@@ -175447,7 +175891,7 @@
             </tr><tr class="dup">
                 <td class="mono">20284882947</td>
                 <td>2026-10-14 11:56:00</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Buenos Aires</td>
                 
                 <td>true</td>
@@ -176381,18 +176825,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20374393996</td>
-                <td>2026-10-13 18:18:58</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Cordoba Province</td>
-                
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20148260657</td>
                 <td>2026-10-13 18:18:03</td>
                 <td><code>Presentar y Salir</code></td>
@@ -176767,7 +177199,7 @@
             </tr><tr class="dup">
                 <td class="mono">20370074470</td>
                 <td>2026-10-13 13:23:11</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Buenos Aires Province</td>
                 
                 <td>true</td>
@@ -176779,7 +177211,7 @@
             </tr><tr class="dup">
                 <td class="mono">20370074470</td>
                 <td>2026-10-13 13:23:11</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires Province</td>
                 
                 <td>true</td>
@@ -176805,18 +177237,6 @@
                 <td>2026-10-13 13:04:17</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Cordoba Province</td>
-                
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20377588186</td>
-                <td>2026-10-13 12:48:26</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>La Pampa Province</td>
                 
                 <td>false</td>
                 <td></td>
@@ -179237,42 +179657,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20374013174</td>
-                <td>2026-10-07 12:20:29</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Neuquen Province</td>
-                
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr class="dup">
-                <td class="mono">20374013174</td>
-                <td>2026-10-07 12:19:44</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Neuquen Province</td>
-                
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>Sí</td>
-                
-            </tr><tr class="dup">
-                <td class="mono">20374013174</td>
-                <td>2026-10-07 12:18:02</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Neuquen Province</td>
-                
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>Sí</td>
-                
-            </tr><tr>
                 <td class="mono">20188251537</td>
                 <td>2026-10-07 12:14:30</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -180539,18 +180923,6 @@
                 <td>Santa Fe Province</td>
                 
                 <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20374203275</td>
-                <td>2026-09-23 13:32:45</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Salta Province</td>
-                
-                <td>true</td>
                 <td></td>
                 <td></td>
                 <td></td>
@@ -181948,18 +182320,6 @@
                 <td></td>
                 <td>No</td>
                 
-            </tr><tr>
-                <td class="mono">20203812117</td>
-                <td>2026-09-16 23:20:59</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>San Luis Province</td>
-                
-                <td>true</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
             </tr><tr class="dup">
                 <td class="mono">20203812117</td>
                 <td>2026-09-16 23:20:59</td>
@@ -181971,6 +182331,18 @@
                 <td></td>
                 <td></td>
                 <td>Sí</td>
+                
+            </tr><tr>
+                <td class="mono">20203812117</td>
+                <td>2026-09-16 23:20:59</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>San Luis Province</td>
+                
+                <td>true</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
                 
             </tr><tr>
                 <td class="mono">20144013124</td>
@@ -182897,18 +183269,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20375852749</td>
-                <td>2026-09-15 19:04:04</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Corrientes Province</td>
-                
-                <td>false</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20285294100</td>
                 <td>2026-09-15 19:00:40</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -182923,7 +183283,7 @@
             </tr><tr class="dup">
                 <td class="mono">20285294100</td>
                 <td>2026-09-15 19:00:38</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Neuquen Province</td>
                 
                 <td>true</td>
@@ -182935,7 +183295,7 @@
             </tr><tr class="dup">
                 <td class="mono">20285294100</td>
                 <td>2026-09-15 19:00:38</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Neuquen Province</td>
                 
                 <td>true</td>
@@ -183655,7 +184015,7 @@
             </tr><tr class="dup">
                 <td class="mono">20162256506</td>
                 <td>2026-09-15 11:14:46</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Neuquen Province</td>
                 
                 <td>$18.506,23</td>
@@ -183667,7 +184027,7 @@
             </tr><tr class="dup">
                 <td class="mono">20162256506</td>
                 <td>2026-09-15 11:14:46</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Neuquen Province</td>
                 
                 <td>$18.506,23</td>
@@ -183969,18 +184329,6 @@
                 <td>2026-09-15 09:45:33</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Santa Fe Province</td>
-                
-                <td>$0,00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20374393996</td>
-                <td>2026-09-15 09:39:59</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Cordoba Province</td>
                 
                 <td>$0,00</td>
                 <td></td>
@@ -184901,18 +185249,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20374896831</td>
-                <td>2026-09-14 13:39:08</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires Province</td>
-                
-                <td>$0,00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20125243704</td>
                 <td>2026-09-14 13:38:14</td>
                 <td><code>Presentar y Salir</code></td>
@@ -184931,18 +185267,6 @@
                 <td>Neuquen Province</td>
                 
                 <td>$641.061,09</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20377588186</td>
-                <td>2026-09-14 13:22:50</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>La Pampa Province</td>
-                
-                <td>$0,00</td>
                 <td></td>
                 <td></td>
                 <td></td>
@@ -187267,7 +187591,7 @@
             </tr><tr class="dup">
                 <td class="mono">20373681025</td>
                 <td>2026-09-10 09:00:13</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires Province</td>
                 
                 <td>$22.232,49</td>
@@ -187279,7 +187603,7 @@
             </tr><tr class="dup">
                 <td class="mono">20373681025</td>
                 <td>2026-09-10 09:00:13</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Buenos Aires Province</td>
                 
                 <td>$22.232,49</td>
@@ -187375,7 +187699,7 @@
             </tr><tr class="dup">
                 <td class="mono">20201405417</td>
                 <td>2026-09-09 18:52:35</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Santa Fe Province</td>
                 
                 <td>$37.500,00</td>
@@ -187387,7 +187711,7 @@
             </tr><tr class="dup">
                 <td class="mono">20201405417</td>
                 <td>2026-09-09 18:52:35</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Santa Fe Province</td>
                 
                 <td>$37.500,00</td>
@@ -189161,30 +189485,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20374013174</td>
-                <td>2026-09-02 12:00:07</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Neuquen Province</td>
-                
-                <td>$106.224,74</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr class="dup">
-                <td class="mono">20374013174</td>
-                <td>2026-09-02 12:00:02</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Neuquen Province</td>
-                
-                <td>$106.224,74</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>Sí</td>
-                
-            </tr><tr>
                 <td class="mono">20061437259</td>
                 <td>2026-09-02 11:46:25</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -190675,7 +190975,7 @@
             </tr><tr class="dup">
                 <td class="mono">20355145930</td>
                 <td>2026-08-19 10:39:28</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Mendoza Province</td>
                 
                 <td>$52.500,00</td>
@@ -190687,19 +190987,7 @@
             </tr><tr class="dup">
                 <td class="mono">20355145930</td>
                 <td>2026-08-19 10:39:28</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Mendoza Province</td>
-                
-                <td>$52.500,00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>Sí</td>
-                
-            </tr><tr class="dup">
-                <td class="mono">20355145930</td>
-                <td>2026-08-19 10:39:24</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Mendoza Province</td>
                 
                 <td>$52.500,00</td>
@@ -190712,6 +191000,18 @@
                 <td class="mono">20355145930</td>
                 <td>2026-08-19 10:39:24</td>
                 <td><code>Presentar y Salir</code></td>
+                <td>Mendoza Province</td>
+                
+                <td>$52.500,00</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>Sí</td>
+                
+            </tr><tr class="dup">
+                <td class="mono">20355145930</td>
+                <td>2026-08-19 10:39:24</td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Mendoza Province</td>
                 
                 <td>$52.500,00</td>
@@ -191215,7 +191515,7 @@
             </tr><tr class="dup">
                 <td class="mono">20321371370</td>
                 <td>2026-08-18 17:23:22</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Cordoba Province</td>
                 
                 <td>$222.120,00</td>
@@ -191227,7 +191527,7 @@
             </tr><tr class="dup">
                 <td class="mono">20321371370</td>
                 <td>2026-08-18 17:23:22</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Cordoba Province</td>
                 
                 <td>$222.120,00</td>
@@ -191443,7 +191743,7 @@
             </tr><tr class="dup">
                 <td class="mono">20081570788</td>
                 <td>2026-08-18 14:37:04</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Rio Negro Province</td>
                 
                 <td>$69.457,20</td>
@@ -191455,7 +191755,7 @@
             </tr><tr class="dup">
                 <td class="mono">20081570788</td>
                 <td>2026-08-18 14:37:04</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Rio Negro Province</td>
                 
                 <td>$69.457,20</td>
@@ -191945,18 +192245,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20375852749</td>
-                <td>2026-08-18 09:33:38</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Corrientes Province</td>
-                
-                <td>$0,00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20267352705</td>
                 <td>2026-08-18 09:11:25</td>
                 <td><code>Presentar y Salir</code></td>
@@ -191985,18 +192273,6 @@
                 <td>2026-08-18 08:59:53</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Rio Negro Province</td>
-                
-                <td>$0,00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20374393996</td>
-                <td>2026-08-18 08:53:47</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Cordoba Province</td>
                 
                 <td>$0,00</td>
                 <td></td>
@@ -192571,7 +192847,7 @@
             </tr><tr class="dup">
                 <td class="mono">20268899430</td>
                 <td>2026-08-14 19:49:03</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Mendoza Province</td>
                 
                 <td>$74.675,03</td>
@@ -192583,7 +192859,7 @@
             </tr><tr class="dup">
                 <td class="mono">20268899430</td>
                 <td>2026-08-14 19:49:03</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Mendoza Province</td>
                 
                 <td>$74.675,03</td>
@@ -192883,18 +193159,6 @@
             </tr><tr>
                 <td class="mono">20269370751</td>
                 <td>2026-08-14 16:35:53</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Buenos Aires Province</td>
-                
-                <td>$0,00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20374896831</td>
-                <td>2026-08-14 16:31:25</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires Province</td>
                 
@@ -193217,18 +193481,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20377588186</td>
-                <td>2026-08-14 12:39:44</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>La Pampa Province</td>
-                
-                <td>$0,00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20358885463</td>
                 <td>2026-08-14 12:37:53</td>
                 <td><code>Presentar y Salir</code></td>
@@ -193301,18 +193553,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20374671392</td>
-                <td>2026-08-14 11:53:42</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Entre Rios Province</td>
-                
-                <td>$0,00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20102350546</td>
                 <td>2026-08-14 11:36:15</td>
                 <td><code>Presentar y Salir</code></td>
@@ -193343,18 +193583,6 @@
                 <td>Santiago del Estero Province</td>
                 
                 <td>$0,00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20375506190</td>
-                <td>2026-08-14 11:19:15</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Neuquen Province</td>
-                
-                <td>$256.023,21</td>
                 <td></td>
                 <td></td>
                 <td></td>
@@ -193996,18 +194224,6 @@
                 <td></td>
                 <td>No</td>
                 
-            </tr><tr class="dup">
-                <td class="mono">20183665414</td>
-                <td>2026-08-13 17:37:01</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Rio Negro Province</td>
-                
-                <td>$0,00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>Sí</td>
-                
             </tr><tr>
                 <td class="mono">20305114600</td>
                 <td>2026-08-13 17:37:01</td>
@@ -194019,6 +194235,18 @@
                 <td></td>
                 <td></td>
                 <td>No</td>
+                
+            </tr><tr class="dup">
+                <td class="mono">20183665414</td>
+                <td>2026-08-13 17:37:01</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Rio Negro Province</td>
+                
+                <td>$0,00</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>Sí</td>
                 
             </tr><tr>
                 <td class="mono">20219066075</td>
@@ -196049,18 +196277,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20374091523</td>
-                <td>2026-08-11 15:34:18</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Santa Fe Province</td>
-                
-                <td>$0,00</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20247444395</td>
                 <td>2026-08-11 15:30:24</td>
                 <td><code>Presentar y Salir</code></td>
@@ -196987,7 +197203,7 @@
             </tr><tr class="dup">
                 <td class="mono">20302138657</td>
                 <td>2026-08-10 11:54:03</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Buenos Aires</td>
                 
                 <td>$25.070,00</td>
@@ -196999,7 +197215,7 @@
             </tr><tr class="dup">
                 <td class="mono">20302138657</td>
                 <td>2026-08-10 11:54:03</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires</td>
                 
                 <td>$25.070,00</td>
@@ -197455,7 +197671,7 @@
             </tr><tr class="dup">
                 <td class="mono">20283953484</td>
                 <td>2026-08-07 15:52:27</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Rio Negro Province</td>
                 
                 <td>$32.000,00</td>
@@ -197467,7 +197683,7 @@
             </tr><tr class="dup">
                 <td class="mono">20283953484</td>
                 <td>2026-08-07 15:52:27</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Rio Negro Province</td>
                 
                 <td>$32.000,00</td>
@@ -198883,7 +199099,7 @@
             </tr><tr class="dup">
                 <td class="mono">20172026843</td>
                 <td>2026-07-21 17:48:04</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Mendoza Province</td>
                 
                 <td>$87.343,50</td>
@@ -198895,7 +199111,7 @@
             </tr><tr class="dup">
                 <td class="mono">20172026843</td>
                 <td>2026-07-21 17:48:04</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Mendoza Province</td>
                 
                 <td>$87.343,50</td>
@@ -198931,7 +199147,7 @@
             </tr><tr class="dup">
                 <td class="mono">20172026843</td>
                 <td>2026-07-21 17:47:44</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Mendoza Province</td>
                 
                 <td>$87.343,50</td>
@@ -198943,18 +199159,6 @@
             </tr><tr class="dup">
                 <td class="mono">20172026843</td>
                 <td>2026-07-21 17:47:44</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Mendoza Province</td>
-                
-                <td>$87.343,50</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>Sí</td>
-                
-            </tr><tr class="dup">
-                <td class="mono">20172026843</td>
-                <td>2026-07-21 17:47:40</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Mendoza Province</td>
                 
@@ -198968,6 +199172,18 @@
                 <td class="mono">20172026843</td>
                 <td>2026-07-21 17:47:40</td>
                 <td><code>Presentar y Generar Pago</code></td>
+                <td>Mendoza Province</td>
+                
+                <td>$87.343,50</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>Sí</td>
+                
+            </tr><tr class="dup">
+                <td class="mono">20172026843</td>
+                <td>2026-07-21 17:47:40</td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Mendoza Province</td>
                 
                 <td>$87.343,50</td>
@@ -199416,18 +199632,6 @@
                 
                 <td>$0,00</td>
                 <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20375852749</td>
-                <td>2026-07-17 12:33:26</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Corrientes Province</td>
-                
-                <td>$0,00</td>
-                <td>5</td>
                 <td></td>
                 <td></td>
                 <td>No</td>
@@ -200909,18 +201113,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20375506190</td>
-                <td>2026-07-15 11:02:00</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Neuquen Province</td>
-                
-                <td>$36.038,27</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20127517631</td>
                 <td>2026-07-15 10:49:15</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -200956,6 +201148,18 @@
                 <td></td>
                 <td>No</td>
                 
+            </tr><tr>
+                <td class="mono">20225986321</td>
+                <td>2026-07-15 09:55:00</td>
+                <td><code>Presentar y Generar Pago</code></td>
+                <td>Rio Negro Province</td>
+                
+                <td>$185.875,15</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
             </tr><tr class="dup">
                 <td class="mono">20225986321</td>
                 <td>2026-07-15 09:55:00</td>
@@ -200969,18 +201173,6 @@
                 <td>Sí</td>
                 
             </tr><tr>
-                <td class="mono">20225986321</td>
-                <td>2026-07-15 09:55:00</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Rio Negro Province</td>
-                
-                <td>$185.875,15</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20062875802</td>
                 <td>2026-07-15 09:51:17</td>
                 <td><code>Presentar y Generar Pago</code></td>
@@ -200988,18 +201180,6 @@
                 
                 <td>$72.381,73</td>
                 <td>5</td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20376281893</td>
-                <td>2026-07-15 09:49:30</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Cordoba Province</td>
-                
-                <td>$0,00</td>
-                <td>vacio</td>
                 <td></td>
                 <td></td>
                 <td>No</td>
@@ -203083,7 +203263,7 @@
             </tr><tr class="dup">
                 <td class="mono">20252939777</td>
                 <td>2026-07-10 10:34:11</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Rio Negro Province</td>
                 
                 <td>$55.000,00</td>
@@ -203095,7 +203275,7 @@
             </tr><tr class="dup">
                 <td class="mono">20252939777</td>
                 <td>2026-07-10 10:34:11</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Rio Negro Province</td>
                 
                 <td>$55.000,00</td>
@@ -203280,18 +203460,6 @@
                 
                 <td>$0,00</td>
                 <td>5</td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20374393996</td>
-                <td>2026-07-08 11:32:57</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Cordoba Province</td>
-                
-                <td>$0,00</td>
-                <td></td>
                 <td></td>
                 <td></td>
                 <td>No</td>
@@ -205841,18 +206009,6 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">20375506190</td>
-                <td>2026-06-16 12:27:07</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Neuquen Province</td>
-                
-                <td>$265.067,21</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20282411610</td>
                 <td>2026-06-16 12:06:14</td>
                 <td><code>Presentar y Salir</code></td>
@@ -207169,18 +207325,6 @@
                 
                 <td>$0,00</td>
                 <td>5</td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20377588186</td>
-                <td>2026-06-12 12:30:30</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>La Pampa Province</td>
-                
-                <td>$0,00</td>
-                <td></td>
                 <td></td>
                 <td></td>
                 <td>No</td>
@@ -211123,18 +211267,6 @@
                 <td>Sí</td>
                 
             </tr><tr>
-                <td class="mono">20375506190</td>
-                <td>2026-05-15 10:37:35</td>
-                <td><code>Presentar y Generar Pago</code></td>
-                <td>Neuquen Province</td>
-                
-                <td>$444.946,50</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">20149750496</td>
                 <td>2026-05-15 10:33:03</td>
                 <td><code>Presentar y Salir</code></td>
@@ -212198,18 +212330,6 @@
                 
                 <td>$61.005,69</td>
                 <td>vacio</td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
-                <td class="mono">20377588186</td>
-                <td>2026-05-13 11:48:39</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>La Pampa Province</td>
-                
-                <td>$0,00</td>
-                <td></td>
                 <td></td>
                 <td></td>
                 <td>No</td>
@@ -214629,7 +214749,7 @@
             </tr><tr class="dup">
                 <td class="mono">20236319939</td>
                 <td>2026-04-21 00:30:30</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Cordoba Province</td>
                 
                 <td>$914,60</td>
@@ -214641,7 +214761,7 @@
             </tr><tr class="dup">
                 <td class="mono">20236319939</td>
                 <td>2026-04-21 00:30:30</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Cordoba Province</td>
                 
                 <td>$914,60</td>
@@ -224613,7 +224733,7 @@
             </tr><tr class="dup">
                 <td class="mono">30712304258</td>
                 <td>2026-03-16 10:28:49</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Santa Fe Province</td>
                 
                 <td>$477.198,92</td>
@@ -224625,7 +224745,7 @@
             </tr><tr class="dup">
                 <td class="mono">30712304258</td>
                 <td>2026-03-16 10:28:49</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Santa Fe Province</td>
                 
                 <td>$477.198,92</td>
@@ -224997,7 +225117,7 @@
             </tr><tr class="dup">
                 <td class="mono">27335261939</td>
                 <td>2026-03-16 08:04:20</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Buenos Aires</td>
                 
                 <td>$45.725,75</td>
@@ -225009,7 +225129,7 @@
             </tr><tr class="dup">
                 <td class="mono">27335261939</td>
                 <td>2026-03-16 08:04:20</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Buenos Aires</td>
                 
                 <td>$45.725,75</td>
@@ -226207,24 +226327,24 @@
                 <td>No</td>
                 
             </tr><tr>
-                <td class="mono">27145793667</td>
-                <td>2026-03-13 11:52:47</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Cordoba Province</td>
-                
-                <td>$282.206,28</td>
-                <td>5</td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
-            </tr><tr>
                 <td class="mono">27128377323</td>
                 <td>2026-03-13 11:52:47</td>
                 <td><code>Presentar y Salir</code></td>
                 <td>Santa Fe Province</td>
                 
                 <td>$0,00</td>
+                <td>5</td>
+                <td></td>
+                <td></td>
+                <td>No</td>
+                
+            </tr><tr>
+                <td class="mono">27145793667</td>
+                <td>2026-03-13 11:52:47</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Cordoba Province</td>
+                
+                <td>$282.206,28</td>
                 <td>5</td>
                 <td></td>
                 <td></td>
@@ -226881,7 +227001,7 @@
             </tr><tr class="dup">
                 <td class="mono">20270913416</td>
                 <td>2026-03-12 20:04:59</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Rio Negro Province</td>
                 
                 <td>$67,76</td>
@@ -226893,7 +227013,7 @@
             </tr><tr class="dup">
                 <td class="mono">20270913416</td>
                 <td>2026-03-12 20:04:59</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Rio Negro Province</td>
                 
                 <td>$67,76</td>
@@ -227469,7 +227589,7 @@
             </tr><tr class="dup">
                 <td class="mono">27961443461</td>
                 <td>2026-03-12 13:39:37</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Neuquen Province</td>
                 
                 <td>$47.322,00</td>
@@ -227481,7 +227601,7 @@
             </tr><tr class="dup">
                 <td class="mono">27961443461</td>
                 <td>2026-03-12 13:39:37</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Neuquen Province</td>
                 
                 <td>$47.322,00</td>
@@ -233538,18 +233658,6 @@
                 <td></td>
                 <td>No</td>
                 
-            </tr><tr>
-                <td class="mono">30712142827</td>
-                <td>2026-02-18 14:53:26</td>
-                <td><code>Presentar y Salir</code></td>
-                <td>Chubut Province</td>
-                
-                <td>$883.492,53</td>
-                <td></td>
-                <td></td>
-                <td></td>
-                <td>No</td>
-                
             </tr><tr class="dup">
                 <td class="mono">30712142827</td>
                 <td>2026-02-18 14:53:26</td>
@@ -233561,6 +233669,18 @@
                 <td></td>
                 <td></td>
                 <td>Sí</td>
+                
+            </tr><tr>
+                <td class="mono">30712142827</td>
+                <td>2026-02-18 14:53:26</td>
+                <td><code>Presentar y Salir</code></td>
+                <td>Chubut Province</td>
+                
+                <td>$883.492,53</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>No</td>
                 
             </tr><tr class="dup">
                 <td class="mono">30712142827</td>
@@ -234190,7 +234310,7 @@
             </tr><tr class="dup">
                 <td class="mono">20254810232</td>
                 <td>2026-02-18 08:09:13</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Cordoba Province</td>
                 
                 <td>$28.544,41</td>
@@ -234202,7 +234322,7 @@
             </tr><tr class="dup">
                 <td class="mono">20254810232</td>
                 <td>2026-02-18 08:09:13</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Cordoba Province</td>
                 
                 <td>$28.544,41</td>
@@ -236146,7 +236266,7 @@
             </tr><tr class="dup">
                 <td class="mono">30708332891</td>
                 <td>2026-02-13 13:04:51</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Cordoba Province</td>
                 
                 <td>$534,52</td>
@@ -236158,7 +236278,7 @@
             </tr><tr class="dup">
                 <td class="mono">30708332891</td>
                 <td>2026-02-13 13:04:51</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Cordoba Province</td>
                 
                 <td>$534,52</td>
@@ -238535,7 +238655,7 @@
             </tr><tr class="dup">
                 <td class="mono">20163926041</td>
                 <td>2026-02-10 16:45:21</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Cordoba Province</td>
                 
                 <td>$17.582,37</td>
@@ -238547,7 +238667,7 @@
             </tr><tr class="dup">
                 <td class="mono">20163926041</td>
                 <td>2026-02-10 16:45:21</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Cordoba Province</td>
                 
                 <td>$17.582,37</td>
@@ -239699,7 +239819,7 @@
             </tr><tr class="dup">
                 <td class="mono">20431308585</td>
                 <td>2026-02-06 11:40:05</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Neuquen Province</td>
                 
                 <td>$35.458,57</td>
@@ -239711,7 +239831,7 @@
             </tr><tr class="dup">
                 <td class="mono">20431308585</td>
                 <td>2026-02-06 11:40:05</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Neuquen Province</td>
                 
                 <td>$35.458,57</td>
@@ -240851,7 +240971,7 @@
             </tr><tr class="dup">
                 <td class="mono">27226372925</td>
                 <td>2026-01-19 19:18:35</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Jujuy Province</td>
                 
                 <td>$1.050.990,93</td>
@@ -240863,7 +240983,7 @@
             </tr><tr class="dup">
                 <td class="mono">27226372925</td>
                 <td>2026-01-19 19:18:35</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Jujuy Province</td>
                 
                 <td>$1.050.990,93</td>
@@ -242435,7 +242555,7 @@
             </tr><tr class="dup">
                 <td class="mono">30712549072</td>
                 <td>2026-01-15 15:30:29</td>
-                <td><code>Presentar y Generar Pago</code></td>
+                <td><code>Presentar y Salir</code></td>
                 <td>Quebec</td>
                 
                 <td>$1.319.844,74</td>
@@ -242447,7 +242567,7 @@
             </tr><tr class="dup">
                 <td class="mono">30712549072</td>
                 <td>2026-01-15 15:30:29</td>
-                <td><code>Presentar y Salir</code></td>
+                <td><code>Presentar y Generar Pago</code></td>
                 <td>Quebec</td>
                 
                 <td>$1.319.844,74</td>
@@ -247823,10 +247943,10 @@ function getThemeColors() {
 Chart.defaults.color = getThemeColors().textColor;
 
 /* Datos base (período completo) */
-const RAW_FECHAS = ["2026-01-01", "2026-01-02", "2026-01-03", "2026-01-05", "2026-01-06", "2026-01-07", "2026-01-08", "2026-01-09", "2026-01-10", "2026-01-11", "2026-01-12", "2026-01-13", "2026-01-14", "2026-01-15", "2026-01-16", "2026-01-17", "2026-01-18", "2026-01-19", "2026-01-20", "2026-01-21", "2026-01-22", "2026-01-23", "2026-01-27", "2026-01-29", "2026-02-01", "2026-02-02", "2026-02-03", "2026-02-04", "2026-02-05", "2026-02-06", "2026-02-07", "2026-02-08", "2026-02-09", "2026-02-10", "2026-02-11", "2026-02-12", "2026-02-13", "2026-02-14", "2026-02-15", "2026-02-16", "2026-02-17", "2026-02-18", "2026-02-19", "2026-02-20", "2026-02-21", "2026-02-22", "2026-02-23", "2026-02-24", "2026-02-25", "2026-02-27", "2026-03-01", "2026-03-02", "2026-03-03", "2026-03-04", "2026-03-05", "2026-03-06", "2026-03-07", "2026-03-09", "2026-03-10", "2026-03-11", "2026-03-12", "2026-03-13", "2026-03-14", "2026-03-15", "2026-03-16", "2026-03-17", "2026-03-18", "2026-03-19", "2026-03-20", "2026-03-25", "2026-03-26", "2026-03-28", "2026-04-01", "2026-04-02", "2026-04-03", "2026-04-04", "2026-04-05", "2026-04-06", "2026-04-07", "2026-04-08", "2026-04-14", "2026-04-15", "2026-04-16", "2026-04-17", "2026-04-18", "2026-04-19", "2026-04-20", "2026-04-21", "2026-04-22", "2026-04-23", "2026-04-24", "2026-04-27", "2026-04-28", "2026-04-29", "2026-04-30", "2026-05-01", "2026-05-02", "2026-05-03", "2026-05-04", "2026-05-05", "2026-05-06", "2026-05-07", "2026-05-08", "2026-05-09", "2026-05-10", "2026-05-11", "2026-05-12", "2026-05-13", "2026-05-14", "2026-05-15", "2026-05-16", "2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21", "2026-05-22", "2026-05-23", "2026-05-24", "2026-05-25", "2026-05-26", "2026-05-27", "2026-05-28", "2026-05-29", "2026-05-30", "2026-05-31", "2026-06-01", "2026-06-02", "2026-06-03", "2026-06-04", "2026-06-05", "2026-06-06", "2026-06-07", "2026-06-08", "2026-06-09", "2026-06-10", "2026-06-11", "2026-06-12", "2026-06-13", "2026-06-14", "2026-06-15", "2026-06-16", "2026-06-17", "2026-06-18", "2026-06-19", "2026-06-20", "2026-06-21", "2026-06-22", "2026-06-23", "2026-06-24", "2026-06-25", "2026-06-26", "2026-06-27", "2026-06-29", "2026-06-30", "2026-07-01", "2026-07-02", "2026-07-03", "2026-07-04", "2026-07-05", "2026-07-06", "2026-07-07", "2026-07-08", "2026-07-09", "2026-07-10", "2026-07-11", "2026-07-12", "2026-07-13", "2026-07-14", "2026-07-15", "2026-07-16", "2026-07-17", "2026-07-18", "2026-07-19", "2026-07-20", "2026-07-21", "2026-07-22", "2026-07-23", "2026-07-24", "2026-07-25", "2026-07-26", "2026-07-27", "2026-07-28", "2026-07-29", "2026-07-30", "2026-07-31", "2026-08-01", "2026-08-02", "2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-08", "2026-08-09", "2026-08-10", "2026-08-11", "2026-08-12", "2026-08-13", "2026-08-14", "2026-08-15", "2026-08-16", "2026-08-17", "2026-08-18", "2026-08-19", "2026-08-20", "2026-08-21", "2026-08-22", "2026-08-23", "2026-08-24", "2026-08-25", "2026-08-26", "2026-08-27", "2026-08-28", "2026-08-29", "2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-05", "2026-09-06", "2026-09-07", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-12", "2026-09-13", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-19", "2026-09-20", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-26", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"];
-const RAW_PRES = [1, 9, 1, 18, 8, 6, 22, 18, 12, 7, 63, 74, 93, 84, 38, 5, 6, 33, 20, 9, 2, 6, 2, 0, 2, 5, 10, 6, 10, 14, 10, 6, 37, 44, 45, 77, 78, 16, 6, 22, 38, 73, 44, 33, 3, 2, 6, 4, 7, 6, 5, 10, 7, 9, 16, 12, 5, 39, 54, 88, 108, 90, 15, 15, 102, 57, 29, 8, 9, 6, 2, 1, 5, 6, 3, 2, 2, 15, 20, 4, 107, 185, 103, 62, 9, 4, 45, 11, 9, 4, 6, 2, 3, 1, 1, 1, 1, 1, 11, 24, 10, 24, 16, 4, 3, 19, 28, 38, 42, 49, 4, 8, 47, 27, 8, 10, 0, 1, 2, 0, 8, 0, 1, 1, 0, 1, 0, 12, 8, 7, 3, 2, 1, 26, 14, 20, 38, 37, 8, 8, 23, 95, 39, 27, 7, 2, 0, 1, 5, 3, 6, 0, 0, 1, 1, 4, 8, 13, 4, 5, 7, 8, 22, 4, 14, 5, 5, 44, 81, 62, 50, 32, 4, 2, 16, 10, 3, 5, 3, 1, 0, 2, 2, 1, 4, 3, 0, 2, 7, 13, 22, 19, 21, 6, 4, 44, 72, 86, 88, 101, 9, 9, 18, 84, 52, 28, 10, 1, 1, 4, 2, 2, 3, 0, 1, 1, 11, 21, 17, 15, 2, 4, 32, 34, 30, 55, 56, 14, 11, 114, 112, 71, 57, 16, 5, 0, 12, 9, 4, 4, 5, 1, 2, 2, 2, 11, 9, 4, 2, 26, 18, 29, 27, 46, 7, 7, 33, 114, 111, 120, 78, 8, 3, 56, 20, 9, 5, 4, 1, 12, 3, 9, 1, 8, 0, 6, 35, 54, 41, 58, 54, 13, 13, 48, 130, 144, 221, 201, 29, 34, 290, 199, 136, 75, 39, 3, 3, 13, 19, 20, 4, 5, 1, 0, 8, 25, 44, 35, 39, 19, 4, 46, 40, 100, 106, 156, 41, 42, 304, 320, 226, 76];
-const RAW_ENV = [1, 6, 0, 14, 3, 4, 14, 9, 10, 3, 45, 40, 60, 63, 23, 5, 5, 23, 14, 8, 2, 6, 1, 0, 1, 3, 7, 4, 6, 9, 9, 5, 18, 30, 28, 50, 50, 14, 4, 17, 25, 50, 30, 26, 1, 3, 2, 3, 7, 3, 0, 5, 6, 7, 10, 6, 4, 28, 30, 55, 65, 60, 7, 10, 78, 43, 21, 8, 8, 6, 2, 1, 2, 7, 3, 1, 1, 11, 12, 2, 77, 137, 64, 45, 9, 4, 31, 8, 7, 3, 5, 1, 3, 1, 1, 0, 1, 1, 5, 14, 8, 18, 12, 7, 8, 36, 60, 53, 83, 97, 15, 15, 99, 62, 39, 12, 3, 0, 1, 2, 10, 7, 1, 2, 0, 0, 6, 24, 20, 12, 12, 6, 5, 36, 27, 40, 66, 85, 15, 14, 43, 161, 87, 47, 34, 3, 1, 4, 8, 2, 4, 1, 0, 1, 2, 9, 20, 16, 2, 8, 16, 17, 34, 18, 22, 9, 8, 72, 141, 106, 83, 58, 9, 6, 39, 21, 13, 12, 8, 2, 1, 4, 3, 4, 6, 4, 2, 3, 20, 26, 36, 17, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 237, 282, 182, 106, 4, 4, 20, 45, 32, 16, 8, 2, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
-const RAW_CERR = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 32, 72, 72, 31, 2, 6, 32, 15, 7, 0, 0, 2, 3, 0, 0, 0, 0, 3, 4, 1, 1, 11, 9, 11, 24, 21, 1, 2, 3, 7, 13, 12, 5, 1, 0, 2, 0, 0, 1, 4, 3, 1, 1, 4, 4, 0, 6, 19, 21, 26, 20, 8, 0, 19, 6, 6, 0, 1, 0, 0, 0, 1, 0, 1, 1, 0, 4, 3, 1, 23, 37, 30, 13, 0, 0, 9, 2, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 5, 11, 0, 5, 8, 0, 3, 9, 25, 33, 28, 41, 8, 5, 24, 18, 6, 7, 3, 0, 0, 0, 2, 0, 1, 0, 0, 1, 2, 1, 5, 6, 3, 2, 1, 9, 11, 22, 29, 37, 6, 4, 19, 65, 34, 21, 11, 1, 1, 1, 1, 2, 7, 1, 1, 0, 0, 3, 2, 7, 2, 2, 11, 9, 14, 2, 18, 3, 5, 51, 60, 62, 36, 29, 2, 3, 11, 9, 1, 4, 1, 0, 0, 0, 2, 2, 1, 2, 1, 3, 5, 8, 13, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 105, 117, 56, 33, 0, 2, 3, 17, 11, 5, 2, 1, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
+const RAW_FECHAS = ["2026-01-01", "2026-01-02", "2026-01-03", "2026-01-05", "2026-01-06", "2026-01-07", "2026-01-08", "2026-01-09", "2026-01-10", "2026-01-11", "2026-01-12", "2026-01-13", "2026-01-14", "2026-01-15", "2026-01-16", "2026-01-17", "2026-01-18", "2026-01-19", "2026-01-20", "2026-01-21", "2026-01-22", "2026-01-23", "2026-01-27", "2026-01-29", "2026-02-01", "2026-02-02", "2026-02-03", "2026-02-04", "2026-02-05", "2026-02-06", "2026-02-07", "2026-02-08", "2026-02-09", "2026-02-10", "2026-02-11", "2026-02-12", "2026-02-13", "2026-02-14", "2026-02-15", "2026-02-16", "2026-02-17", "2026-02-18", "2026-02-19", "2026-02-20", "2026-02-21", "2026-02-22", "2026-02-23", "2026-02-24", "2026-02-25", "2026-02-27", "2026-03-01", "2026-03-02", "2026-03-03", "2026-03-04", "2026-03-05", "2026-03-06", "2026-03-07", "2026-03-09", "2026-03-10", "2026-03-11", "2026-03-12", "2026-03-13", "2026-03-14", "2026-03-15", "2026-03-16", "2026-03-17", "2026-03-18", "2026-03-19", "2026-03-20", "2026-03-25", "2026-03-26", "2026-03-28", "2026-04-01", "2026-04-02", "2026-04-03", "2026-04-04", "2026-04-05", "2026-04-06", "2026-04-07", "2026-04-08", "2026-04-14", "2026-04-15", "2026-04-16", "2026-04-17", "2026-04-18", "2026-04-19", "2026-04-20", "2026-04-21", "2026-04-22", "2026-04-23", "2026-04-24", "2026-04-27", "2026-04-28", "2026-04-29", "2026-04-30", "2026-05-01", "2026-05-02", "2026-05-03", "2026-05-04", "2026-05-05", "2026-05-06", "2026-05-07", "2026-05-08", "2026-05-09", "2026-05-10", "2026-05-11", "2026-05-12", "2026-05-13", "2026-05-14", "2026-05-15", "2026-05-16", "2026-05-17", "2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21", "2026-05-22", "2026-05-23", "2026-05-24", "2026-05-25", "2026-05-26", "2026-05-27", "2026-05-28", "2026-05-29", "2026-05-30", "2026-05-31", "2026-06-01", "2026-06-02", "2026-06-03", "2026-06-04", "2026-06-05", "2026-06-06", "2026-06-07", "2026-06-08", "2026-06-09", "2026-06-10", "2026-06-11", "2026-06-12", "2026-06-13", "2026-06-14", "2026-06-15", "2026-06-16", "2026-06-17", "2026-06-18", "2026-06-19", "2026-06-20", "2026-06-21", "2026-06-22", "2026-06-23", "2026-06-24", "2026-06-25", "2026-06-26", "2026-06-27", "2026-06-29", "2026-06-30", "2026-07-01", "2026-07-02", "2026-07-03", "2026-07-04", "2026-07-05", "2026-07-06", "2026-07-07", "2026-07-08", "2026-07-09", "2026-07-10", "2026-07-11", "2026-07-12", "2026-07-13", "2026-07-14", "2026-07-15", "2026-07-16", "2026-07-17", "2026-07-18", "2026-07-19", "2026-07-20", "2026-07-21", "2026-07-22", "2026-07-23", "2026-07-24", "2026-07-25", "2026-07-26", "2026-07-27", "2026-07-28", "2026-07-29", "2026-07-30", "2026-07-31", "2026-08-01", "2026-08-02", "2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-08", "2026-08-09", "2026-08-10", "2026-08-11", "2026-08-12", "2026-08-13", "2026-08-14", "2026-08-15", "2026-08-16", "2026-08-17", "2026-08-18", "2026-08-19", "2026-08-20", "2026-08-21", "2026-08-22", "2026-08-23", "2026-08-24", "2026-08-25", "2026-08-26", "2026-08-27", "2026-08-28", "2026-08-29", "2026-08-31", "2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-05", "2026-09-06", "2026-09-07", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-12", "2026-09-13", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-19", "2026-09-20", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-26", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"];
+const RAW_PRES = [1, 9, 1, 18, 8, 6, 22, 18, 12, 7, 63, 74, 93, 84, 38, 5, 6, 33, 20, 9, 2, 6, 2, 0, 2, 5, 10, 6, 10, 14, 10, 6, 37, 44, 45, 77, 78, 16, 6, 22, 38, 73, 44, 33, 3, 2, 6, 4, 7, 6, 5, 10, 7, 9, 16, 12, 5, 39, 54, 88, 108, 90, 15, 15, 102, 57, 29, 8, 9, 6, 2, 1, 5, 6, 3, 2, 2, 15, 20, 4, 107, 185, 103, 62, 9, 4, 45, 11, 9, 4, 6, 2, 3, 1, 1, 1, 1, 1, 11, 24, 10, 24, 16, 4, 3, 19, 28, 37, 42, 48, 4, 8, 47, 27, 8, 10, 0, 1, 2, 0, 8, 0, 1, 1, 0, 1, 0, 12, 8, 7, 3, 2, 1, 26, 14, 20, 38, 36, 8, 8, 23, 94, 39, 27, 7, 2, 0, 1, 5, 3, 6, 0, 0, 1, 1, 4, 8, 13, 4, 5, 7, 8, 21, 4, 14, 5, 5, 44, 81, 60, 50, 31, 4, 2, 16, 10, 3, 5, 3, 1, 0, 2, 2, 1, 4, 3, 0, 2, 7, 13, 22, 19, 21, 6, 4, 44, 71, 86, 88, 97, 9, 9, 18, 82, 52, 28, 10, 1, 1, 4, 2, 2, 3, 0, 1, 1, 11, 20, 17, 15, 2, 4, 32, 34, 30, 55, 56, 14, 11, 112, 110, 71, 57, 16, 5, 0, 12, 9, 3, 4, 5, 1, 2, 2, 2, 11, 9, 4, 2, 26, 18, 28, 27, 46, 7, 7, 33, 112, 109, 120, 78, 8, 3, 56, 20, 9, 5, 4, 1, 12, 3, 9, 1, 8, 0, 6, 35, 53, 40, 58, 53, 13, 13, 47, 129, 143, 219, 200, 29, 34, 290, 199, 135, 75, 39, 3, 3, 13, 19, 19, 4, 5, 1, 0, 8, 25, 44, 35, 37, 19, 4, 46, 40, 98, 106, 155, 41, 42, 304, 318, 226, 106, 20];
+const RAW_ENV = [1, 6, 0, 14, 3, 4, 14, 9, 10, 3, 45, 40, 60, 63, 23, 5, 5, 23, 14, 8, 2, 6, 1, 0, 1, 3, 7, 4, 6, 9, 9, 5, 18, 30, 28, 50, 50, 14, 4, 17, 25, 50, 30, 26, 1, 3, 2, 3, 7, 3, 0, 5, 6, 7, 10, 6, 4, 28, 30, 55, 65, 60, 7, 10, 78, 43, 21, 8, 8, 6, 2, 1, 2, 7, 3, 1, 1, 11, 12, 2, 77, 137, 64, 45, 9, 4, 31, 8, 7, 3, 5, 1, 3, 1, 1, 0, 1, 1, 5, 14, 8, 18, 12, 7, 8, 36, 60, 53, 83, 97, 15, 15, 99, 62, 39, 12, 3, 0, 1, 2, 10, 7, 1, 2, 0, 0, 6, 24, 20, 12, 12, 6, 5, 36, 27, 40, 66, 85, 15, 14, 43, 161, 87, 47, 34, 3, 1, 4, 8, 2, 4, 1, 0, 1, 2, 9, 20, 16, 2, 8, 16, 17, 34, 18, 22, 9, 8, 72, 141, 106, 83, 58, 9, 6, 39, 21, 13, 12, 8, 2, 1, 4, 3, 4, 6, 4, 2, 3, 20, 26, 36, 17, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 237, 282, 182, 106, 4, 4, 20, 45, 32, 16, 8, 2, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
+const RAW_CERR = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 32, 72, 72, 31, 2, 6, 32, 15, 7, 0, 0, 2, 3, 0, 0, 0, 0, 3, 4, 1, 1, 11, 9, 11, 24, 21, 1, 2, 3, 7, 13, 12, 5, 1, 0, 2, 0, 0, 1, 4, 3, 1, 1, 4, 4, 0, 6, 19, 21, 26, 20, 8, 0, 19, 6, 6, 0, 1, 0, 0, 0, 1, 0, 1, 1, 0, 4, 3, 1, 23, 37, 30, 13, 0, 0, 9, 2, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 5, 11, 0, 5, 8, 0, 3, 9, 25, 33, 28, 41, 8, 5, 24, 18, 6, 7, 3, 0, 0, 0, 2, 0, 1, 0, 0, 1, 2, 1, 5, 6, 3, 2, 1, 9, 11, 22, 29, 37, 6, 4, 19, 65, 34, 21, 11, 1, 1, 1, 1, 2, 7, 1, 1, 0, 0, 3, 2, 7, 2, 2, 11, 9, 14, 2, 18, 3, 5, 51, 60, 62, 36, 29, 2, 3, 11, 9, 1, 4, 1, 0, 0, 0, 2, 2, 1, 2, 1, 3, 5, 8, 13, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 105, 117, 56, 33, 0, 2, 3, 17, 11, 5, 2, 1, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
 const STOPWORDS = new Set(["a", "al", "algunos", "ante", "antes", "bien", "como", "con", "contra", "cual", "cuando", "de", "del", "desde", "donde", "durante", "e", "el", "ella", "ellos", "en", "entre", "es", "esa", "ese", "eso", "esta", "este", "esto", "estos", "est\u00e1", "fue", "ha", "haber", "hacer", "hasta", "hay", "la", "las", "le", "les", "lo", "los", "me", "mi", "mucho", "muchos", "muy", "m\u00e1s", "nada", "ni", "no", "nos", "o", "otra", "otras", "otro", "otros", "para", "pero", "poco", "poder", "por", "porque", "que", "quien", "quienes", "qu\u00e9", "se", "ser", "si", "sin", "sobre", "son", "su", "sus", "tambi\u00e9n", "tanto", "tengo", "tiene", "todo", "todos", "un", "una", "uno", "unos", "y", "ya", "yo", "\u00e9l"]);
 
 /* Instancias de Chart.js */
