@@ -2639,6 +2639,7 @@
 30718877403,2026-05-18 21:38:09,Buenos Aires,,Error El total distribuido debe ser igual a la base imponible,2
 30718877403,2026-07-16 15:47:57,Mendoza Province,,Error Problemas para obtener sus deducciones,2
 30718888987,2026-07-17 09:53:50,Cordoba Province,,Error Problemas para obtener sus deducciones,2
+30718910877,2026-12-23 17:35:02,Buenos Aires,false,Error El total distribuido debe ser igual a la base imponible,2
 30718915941,2026-07-12 11:59:23,Chubut Province,,Error Problemas para obtener sus deducciones,2
 30718920279,2026-10-20 09:40:49,Cordoba Province,false,Error Debes completar los datos del firmante para continuar.,2
 30718920279,2026-10-20 09:41:44,Cordoba Province,false,Error Debes completar los datos del firmante para continuar.,2
@@ -2651,6 +2652,7 @@
 30718926447,2026-05-15 11:00:14,Cordoba Province,,Error Debe completar los campos,2
 30718926447,2026-05-15 11:00:44,Cordoba Province,,Error El total distribuido debe ser igual a la base imponible,2
 30718940660,2026-07-11 15:00:10,Santa Fe Province,,Error Problemas para obtener sus deducciones,2
+30718944852,2026-12-23 13:05:57,Cordoba Province,false,Error El total distribuido debe ser igual a la base imponible,2
 30718955269,2026-09-14 10:29:31,Buenos Aires Province,,Error El total distribuido debe ser igual a la base imponible,2
 30718955269,2026-09-16 11:48:43,Buenos Aires Province,false,"Error Falla al intentar cerrar DDJJ. No coincide el total de Ingresos no Gravados: $ 0,00 con el tot",2
 30718955269,2026-09-16 11:48:50,Buenos Aires Province,false,"Error Falla al intentar cerrar DDJJ. No coincide el total de Ingresos no Gravados: $ 0,00 con el tot",2
