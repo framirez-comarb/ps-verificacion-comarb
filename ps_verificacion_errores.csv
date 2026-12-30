@@ -1079,6 +1079,7 @@
 20410760275,2026-09-15 17:19:02,Santa Fe Province,false,Error Debes completar los datos del firmante para continuar.,2
 20413536996,2026-12-07 17:29:23,La Pampa Province,false,Error Debe seleccionar un medio de pago,2
 20414389326,2026-07-01 18:38:07,San Luis Province,,Error El total distribuido debe ser igual a la base imponible,2
+20415658681,2026-12-30 10:19:31,Buenos Aires Province,true,Error Debes completar los datos del firmante para continuar.,2
 20415942622,2026-07-14 13:39:33,Cordoba Province,"$1.032.350,50","Error Falla al intentar cerrar DDJJ. No coincide el total de Ingresos Gravados: $ 0,00 con el total ",2
 20415942622,2026-07-14 13:39:37,Cordoba Province,"$1.032.350,50","Error Falla al intentar cerrar DDJJ. No coincide el total de Ingresos Gravados: $ 0,00 con el total ",2
 20415942622,2026-07-14 13:40:15,Cordoba Province,"$1.032.350,50","Error Falla al intentar cerrar DDJJ. No coincide el total de Ingresos Gravados: $ 0,00 con el total ",2
